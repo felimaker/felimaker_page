@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carlos | Senior Full Stack &amp; AI Solutions Engineer</title>
+    <meta name="description" id="meta-description"
+        content="Professional Portfolio of Carlos - Senior Full Stack Developer &amp; AI Solutions Engineer. Over 12 years of experience.">
+    <meta name="keywords" id="meta-keywords"
+        content="Carlos, Portfolio, Software Developer, Full-Stack, AI, Next.js, Node.js, TypeScript">
+    <link rel="canonical" id="canonical-link" href="https://felimaker.com">
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" id="og-url" content="https://felimaker.com">
+    <meta property="og:title" id="og-title" content="Carlos | Senior Full Stack &amp; AI Solutions Engineer">
+    <meta property="og:description" id="og-desc"
+        content="Professional Portfolio of Carlos - Senior Full Stack Developer &amp; AI Solutions Engineer. Over 12 years of experience.">
+    <meta property="og:image" id="og-image" content="https://felimaker.com/assets/img/profile.jpeg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" id="twitter-url" content="https://felimaker.com">
+    <meta name="twitter:title" id="twitter-title" content="Carlos | Senior Full Stack &amp; AI Solutions Engineer">
+    <meta name="twitter:description" id="twitter-desc"
+        content="Professional Portfolio of Carlos - Senior Full Stack Developer &amp; AI Solutions Engineer. Over 12 years of experience.">
+    <meta name="twitter:image" id="twitter-image" content="https://felimaker.com/assets/img/profile.jpeg">
+
+    <!-- PWA & Mobile Optimization -->
+    <meta name="theme-color" content="#0a0a16">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- JSON-LD Structured Data for Person & ProfilePage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Carlos Molano",
+        "jobTitle": "Senior Full Stack Developer & AI Solutions Engineer",
+        "url": "https://felimaker.com",
+        "image": "https://felimaker.com/assets/img/profile.jpeg",
+        "sameAs": [
+          "https://github.com/felimaker",
+          "https://www.linkedin.com/"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Texas",
+          "addressCountry": "US"
+        },
+        "knowsLanguage": [
+          {
+            "@type": "Language",
+            "name": "English"
+          },
+          {
+            "@type": "Language",
+            "name": "Spanish"
+          }
+        ],
+        "knowsAbout": [
+          "Software Engineering",
+          "Full-Stack Development",
+          "Artificial Intelligence",
+          "Next.js",
+          "Node.js",
+          "TypeScript",
+          "SaaS Architecture",
+          "Cloud Computing",
+          "DevOps & CI/CD",
+          "LLM Integration & Prompt Engineering",
+          "Serverless Architectures",
+          "Docker & AWS"
+        ],
+        "gender": "http://schema.org/Male"
+      }
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="styles.css?v=13.0">
+</head>
+
+<body>
+
+    <!-- Background Glow Elements -->
+    <div class="blob-glow blob-1"></div>
+    <div class="blob-glow blob-2"></div>
+    <div class="blob-glow blob-3"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="main-header">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo" id="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">Feli<span class="logo-accent">Maker</span></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li>
+                        <a href="#inicio" class="nav-link active" id="link-inicio">
+                            <span class="lang-es">Inicio</span>
+                            <span class="lang-en">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#hub" class="nav-link" id="link-hub">
+                            <span class="lang-es">Verificación</span>
+                            <span class="lang-en">Verification</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#trayectoria" class="nav-link" id="link-trayectoria">
+                            <span class="lang-es">Trayectoria</span>
+                            <span class="lang-en">Journey</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#proyectos" class="nav-link" id="link-proyectos">
+                            <span class="lang-es">Proyectos</span>
+                            <span class="lang-en">Projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#habilidades" class="nav-link" id="link-habilidades">
+                            <span class="lang-es">Habilidades</span>
+                            <span class="lang-en">Skills</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contacto" class="nav-link" id="link-contacto">
+                            <span class="lang-es">Contacto</span>
+                            <span class="lang-en">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions" style="display: flex; align-items: center; gap: 16px;">
+                <!-- Language Switching Toggle button -->
+                <button class="lang-toggle-btn" id="lang-toggle" aria-label="Cambiar idioma / Change language">
+                    <span class="lang-es">EN</span>
+                    <span class="lang-en">ES</span>
+                </button>
+
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menú / Open menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-info">
+                    <span class="hero-badge lang-es">Disponible para nuevos proyectos</span>
+                    <span class="hero-badge lang-en">Open for opportunities</span>
+
+                    <h1 class="hero-title lang-es">Hola, soy Carlos</h1>
+                    <h1 class="hero-title lang-en">Hi, I'm Carlos</h1>
+
+                    <div class="typed-text-container">
+                        <span class="typed-intro lang-es">Especialista en</span>
+                        <span class="typed-intro lang-en">Specialized in</span>
+                        <span class="typed-wrapper">
+                            <span class="typed-text" id="typed-text"></span><span class="cursor">&nbsp;</span>
+                        </span>
+                    </div>
+
+                    <p class="hero-subtitle lang-es">
+                        Senior Full Stack Developer &amp; Ingeniero de Soluciones de IA con más de 12 años de
+                        experiencia práctica en la arquitectura, escalado y despliegue de aplicaciones de misión
+                        crítica.
+                    </p>
+                    <p class="hero-subtitle lang-en">
+                        Senior Full Stack Developer &amp; AI Solutions Engineer with over 12 years of hands-on
+                        experience architecting, scaling, and deploying mission-critical applications.
+                    </p>
+
+                    <div class="hero-social-links">
+                        <a href="https://github.com/felimaker" target="_blank" rel="noopener noreferrer"
+                            class="social-icon" aria-label="GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                            class="social-icon" aria-label="LinkedIn">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="hero-actions" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center;">
+                        <a href="#hub" class="btn btn-primary lang-es">Explorar Portafolio</a>
+                        <a href="#hub" class="btn btn-primary lang-en">Explore Portfolio</a>
+
+                        <a href="#contacto" class="btn btn-secondary lang-es">Hablemos</a>
+                        <a href="#contacto" class="btn btn-secondary lang-en">Let's Talk</a>
+
+                        <button id="download-cv" class="btn btn-secondary"
+                            style="display: inline-flex; align-items: center; gap: 8px;">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                            </svg>
+                            <span class="lang-es">Descargar CV PDF</span>
+                            <span class="lang-en">Download CV PDF</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-profile">
+                    <div class="profile-card-wrapper">
+                        <div class="profile-card">
+                            <div class="profile-image-container">
+                                <img src="developer_avatar.png?v=6.0" alt="Carlos Developer Avatar"
+                                    class="profile-avatar" id="profile-avatar-img">
+                            </div>
+                            <div class="profile-details">
+                                <h3 class="profile-name">Carlos</h3>
+                                <p class="profile-role">Full-Stack &amp; AI Engineer</p>
+                                <div class="profile-quick-stats">
+                                    <div class="quick-stat-item">
+                                        <span class="quick-stat-num">12+</span>
+                                        <span class="quick-stat-label lang-es">Años Exp</span>
+                                        <span class="quick-stat-label lang-en">Years Exp</span>
+                                    </div>
+                                    <div class="quick-stat-item">
+                                        <span class="quick-stat-num">5</span>
+                                        <span class="quick-stat-label lang-es">Proyectos</span>
+                                        <span class="quick-stat-label lang-en">Projects</span>
+                                    </div>
+                                    <div class="quick-stat-item">
+                                        <span class="quick-stat-num">100%</span>
+                                        <span class="quick-stat-label lang-es">Verificado</span>
+                                        <span class="quick-stat-label lang-en">Verified</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resumen Profesional & Competencias Section -->
+        <section id="about" class="section about-section" style="padding-top: 40px;">
+            <div class="section-header">
+                <span class="section-tag lang-es">Perfil</span>
+                <span class="section-tag lang-en">Profile</span>
+
+                <h2 class="section-title lang-es">Resumen Profesional</h2>
+                <h2 class="section-title lang-en">Professional Summary</h2>
+
+                <p class="section-desc lang-es">
+                    Trayectoria práctica de más de 12 años en la arquitectura, escalabilidad y despliegue de
+                    aplicaciones críticas y automatizaciones de IA.
+                </p>
+                <p class="section-desc lang-en">
+                    Over 12 years of hands-on experience architecting, scaling, and deploying mission-critical
+                    applications and AI automations.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <!-- BIO block -->
+                <div class="about-info-card">
+                    <h3 class="info-card-title lang-es">Quién soy</h3>
+                    <h3 class="info-card-title lang-en">Who I Am</h3>
+
+                    <p class="bio-text lang-es">
+                        Especializado en la construcción de plataformas SaaS multi-tenant, sistemas ERP robustos y
+                        ecosistemas web de alto rendimiento utilizando <strong>React, Next.js, Node.js y
+                            TypeScript</strong>. Experto en la ingeniería de arquitecturas backend escalables,
+                        sincronización de bases de datos en tiempo real con <strong>Supabase y Firebase</strong>, y
+                        diseño de esquemas relacionales complejos (<strong>PostgreSQL, MySQL</strong>).
+                    </p>
+                    <p class="bio-text lang-es">
+                        Certificado como <strong>IBM AI Developer</strong> con amplia experiencia integrando LLMs,
+                        construyendo flujos de automatización personalizados y dominando la ingeniería de prompts
+                        (<em>prompt engineering</em>) para impulsar la eficiencia empresarial.
+                    </p>
+
+                    <p class="bio-text lang-en">
+                        Specialized in building multi-tenant SaaS platforms, robust ERP systems, and high-performance
+                        web ecosystems utilizing <strong>React, Next.js, Node.js, and TypeScript</strong>. Proficient in
+                        engineering scalable backend architectures, real-time database syncing with <strong>Supabase and
+                            Firebase</strong>, and complex relational schema designs (<strong>PostgreSQL,
+                            MySQL</strong>).
+                    </p>
+                    <p class="bio-text lang-en">
+                        A certified <strong>IBM AI Developer</strong> with extensive expertise integrating LLMs,
+                        building custom automation pipelines, and mastering prompt engineering to drive business
+                        efficiency.
+                    </p>
+
+                    <div class="bio-meta-grid" style="margin-top: 10px;">
+                        <div class="meta-item">
+                            <span class="meta-label lang-es">Ubicación:</span>
+                            <span class="meta-label lang-en">Location:</span>
+                            <span class="meta-value">Texas, Estados Unidos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Competencies block -->
+                <div class="interests-container">
+                    <h3 class="interests-title lang-es">Competencias Clave</h3>
+                    <h3 class="interests-title lang-en">Core Competencies</h3>
+
+                    <!-- ES Competencies list -->
+                    <ul class="lang-es" style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+                        <li
+                            style="background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; display: flex; flex-direction: column; gap: 4px;">
+                            <strong style="color: var(--primary-green);">Arquitectura Frontend:</strong>
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">React (Hooks, Context, Gestión de
+                                Estado), Next.js (App Router, SSR, SSG), TypeScript, Tailwind CSS, Flutter (Mobile
+                                Multiplataforma).</span>
+                        </li>
+                        <li
+                            style="background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; display: flex; flex-direction: column; gap: 4px;">
+                            <strong style="color: var(--primary-green);">Ingeniería de Backend y APIs:</strong>
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">Node.js, Python, APIs RESTful,
+                                Webhooks, Serverless Functions, Microservicios.</span>
+                        </li>
+                        <li
+                            style="background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; display: flex; flex-direction: column; gap: 4px;">
+                            <strong style="color: var(--primary-green);">Bases de Datos y BaaS:</strong>
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">PostgreSQL, MySQL, Supabase
+                                (Real-time, Row-Level Security), Firebase, Normalización de Datos y Optimización de
+                                Consultas.</span>
+                        </li>
+                        <li
+                            style="background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; display: flex; flex-direction: column; gap: 4px;">
+                            <strong style="color: var(--primary-green);">IA y Automatización:</strong>
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">Desarrollo de IA Certificado por
+                                IBM, Integración de IA Generativa, OpenAI API, Ingeniería de Prompts, Flujos de
+                                Automatización de WhatsApp/CRM.</span>
+                        </li>
+                    </ul>
+
+                    <!-- EN Competencies list -->
+                    <ul class="lang-en" style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+                        <li
+                            style="background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; display: flex; flex-direction: column; gap: 4px;">
+                            <strong style="color: var(--primary-green);">Frontend Architecture:</strong>
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">React (Hooks, Context, State
+                                Management), Next.js (App Router, SSR, SSG), TypeScript, Tailwind CSS, Flutter
+                                (Cross-platform Mobile).</span>
+                        </li>
+                        <li
+                            style="background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; display: flex; flex-direction: column; gap: 4px;">
+                            <strong style="color: var(--primary-green);">Backend &amp; API Engineering:</strong>
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">Node.js, Python, RESTful APIs,
+                                Webhooks, Serverless Functions, Microservices.</span>
+                        </li>
+                        <li
+                            style="background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; display: flex; flex-direction: column; gap: 4px;">
+                            <strong style="color: var(--primary-green);">Databases &amp; BaaS:</strong>
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">PostgreSQL, MySQL, Supabase
+                                (Real-time, Row-Level Security), Firebase, Database Normalization &amp; Query
+                                Optimization.</span>
+                        </li>
+                        <li
+                            style="background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; display: flex; flex-direction: column; gap: 4px;">
+                            <strong style="color: var(--primary-green);">AI &amp; Automation:</strong>
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">IBM Certified AI Development,
+                                Generative AI Integration, OpenAI API, Prompt Engineering, WhatsApp/CRM Automation
+                                Pipelines.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Verification Hub Section -->
+        <section id="hub" class="section hub-section">
+            <div class="section-header">
+                <span class="section-tag lang-es">Hub de Validación</span>
+                <span class="section-tag lang-en">Validation Hub</span>
+
+                <h2 class="section-title lang-es">Canales de Verificación Directa</h2>
+                <h2 class="section-title lang-en">Direct Verification Channels</h2>
+
+                <p class="section-desc lang-es">
+                    La mejor prueba del trabajo de un desarrollador es la evidencia en tiempo real. Utiliza las
+                    siguientes plataformas para auditar mis repositorios, probar despliegues activos y comprobar mis
+                    certificaciones oficiales.
+                </p>
+                <p class="section-desc lang-en">
+                    The best proof of a developer's work is real-time evidence. Use the following platforms to audit my
+                    repositories, test live deployments, and check my official certifications.
+                </p>
+            </div>
+
+            <div class="about-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px;">
+                <!-- Category 1: Código y Repositorios -->
+                <div class="about-info-card" id="cat-code"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div class="resource-icon-wrapper"
+                            style="background-color: rgba(99, 102, 241, 0.1); color: var(--accent-indigo);">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                            </svg>
+                        </div>
+                        <h3 class="info-card-title lang-es">Código y Repositorios</h3>
+                        <h3 class="info-card-title lang-en">Code &amp; Repositories</h3>
+
+                        <p class="bio-text lang-es" style="font-size: 0.95rem; margin-bottom: 20px;">
+                            Inspecciona la calidad de mi código fuente, la estructuración de mis proyectos y el
+                            historial de contribuciones de forma directa.
+                        </p>
+                        <p class="bio-text lang-en" style="font-size: 0.95rem; margin-bottom: 20px;">
+                            Inspect the quality of my source code, project architecture, and contributions history
+                            directly.
+                        </p>
+
+                        <ul class="lang-es"
+                            style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
+                            <li style="border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+                                <strong>GitHub:</strong> Repositorios públicos con historial de commits transparente.
+                            </li>
+                            <li style="padding-bottom: 8px;">
+                                <strong>Gists:</strong> Scripts rápidos de automatización y snippets de lógica.
+                            </li>
+                        </ul>
+                        <ul class="lang-en"
+                            style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
+                            <li style="border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+                                <strong>GitHub:</strong> Public repositories with transparent commits history.
+                            </li>
+                            <li style="padding-bottom: 8px;">
+                                <strong>Gists:</strong> Quick automation scripts and isolated logic snippets.
+                            </li>
+                        </ul>
+                    </div>
+                    <div style="display: flex; gap: 12px;">
+                        <a href="https://github.com/felimaker" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary" style="flex: 1; padding: 10px; font-size: 0.85rem;">GitHub ↗</a>
+                        <a href="https://github.com/felimaker" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary" style="flex: 1; padding: 10px; font-size: 0.85rem;">Gists ↗</a>
+                    </div>
+                </div>
+
+                <!-- Category 2: Despliegues en Vivo -->
+                <div class="about-info-card" id="cat-deploy"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div class="resource-icon-wrapper"
+                            style="background-color: rgba(6, 182, 212, 0.1); color: var(--accent-cyan);">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                            </svg>
+                        </div>
+                        <h3 class="info-card-title lang-es">Despliegues en Vivo</h3>
+                        <h3 class="info-card-title lang-en">Live Deployments</h3>
+
+                        <p class="bio-text lang-es" style="font-size: 0.95rem; margin-bottom: 20px;">
+                            Ejecuta las aplicaciones en producción y comprueba la velocidad, adaptabilidad y rendimiento
+                            de mis desarrollos frontend.
+                        </p>
+                        <p class="bio-text lang-en" style="font-size: 0.95rem; margin-bottom: 20px;">
+                            Run applications in production environments and test speed, adaptability, and performance of
+                            my frontend interfaces.
+                        </p>
+
+                        <ul class="lang-es"
+                            style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
+                            <li style="border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+                                <strong>Vercel:</strong> Optimizado para aplicaciones SPA y SSR basadas en React y
+                                Next.js.
+                            </li>
+                            <li style="padding-bottom: 8px;">
+                                <strong>Netlify:</strong> Excelente para el despliegue continuo de sitios estáticos y
+                                scripts.
+                            </li>
+                        </ul>
+                        <ul class="lang-en"
+                            style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
+                            <li style="border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+                                <strong>Vercel:</strong> Optimized for SPA and SSR applications based on React and
+                                Next.js.
+                            </li>
+                            <li style="padding-bottom: 8px;">
+                                <strong>Netlify:</strong> Great for continuous deployment of static sites and dynamic
+                                scripts.
+                            </li>
+                        </ul>
+                    </div>
+                    <div style="display: flex; gap: 12px;">
+                        <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary" style="flex: 1; padding: 10px; font-size: 0.85rem;">Vercel ↗</a>
+                        <a href="https://www.netlify.com/" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary" style="flex: 1; padding: 10px; font-size: 0.85rem;">Netlify ↗</a>
+                    </div>
+                </div>
+
+                <!-- Category 3: Certificaciones -->
+                <div class="about-info-card" id="cat-verify"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div class="resource-icon-wrapper"
+                            style="background-color: rgba(168, 85, 247, 0.1); color: var(--accent-purple);">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                            </svg>
+                        </div>
+                        <h3 class="info-card-title lang-es">Perfil y Certificados</h3>
+                        <h3 class="info-card-title lang-en">Profile &amp; Credentials</h3>
+
+                        <p class="bio-text lang-es" style="font-size: 0.95rem; margin-bottom: 20px;">
+                            Valida mi trayectoria profesional, mis recomendaciones y las insignias oficiales avaladas
+                            por terceros del sector tecnológico.
+                        </p>
+                        <p class="bio-text lang-en" style="font-size: 0.95rem; margin-bottom: 20px;">
+                            Validate my professional journey, reviews, and official badges issued by technology sector
+                            authorities.
+                        </p>
+
+                        <ul class="lang-es"
+                            style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
+                            <li style="border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+                                <strong>LinkedIn:</strong> Red profesional, aptitudes e historial formativo.
+                            </li>
+                            <li style="padding-bottom: 8px;">
+                                <strong>Credly:</strong> Insignias verificadas emitidas por Google, IBM, AWS y
+                                Microsoft.
+                            </li>
+                        </ul>
+                        <ul class="lang-en"
+                            style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
+                            <li style="border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+                                <strong>LinkedIn:</strong> Professional network, endorsements, and career timeline.
+                            </li>
+                            <li style="padding-bottom: 8px;">
+                                <strong>Credly:</strong> Verified badges issued by Google, IBM, AWS, and Microsoft.
+                            </li>
+                        </ul>
+                    </div>
+                    <div style="display: flex; gap: 12px;">
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary" style="flex: 1; padding: 10px; font-size: 0.85rem;">LinkedIn ↗</a>
+                        <a href="https://www.credly.com/" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary" style="flex: 1; padding: 10px; font-size: 0.85rem;">Credly ↗</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trayectoria Section -->
+        <section id="trayectoria" class="section experience-section">
+            <div class="section-header">
+                <span class="section-tag lang-es">Mi Trayectoria</span>
+                <span class="section-tag lang-en">Journey</span>
+
+                <h2 class="section-title lang-es">Experiencia y Logros</h2>
+                <h2 class="section-title lang-en">Professional Experience</h2>
+
+                <p class="section-desc lang-es">Una cronología de mi evolución profesional en el desarrollo de software,
+                    diseño de arquitecturas e implementación de soluciones.</p>
+                <p class="section-desc lang-en">A chronological timeline of my professional growth in software
+                    development, architecture engineering, and systems implementation.</p>
+            </div>
+
+            <div class="experience-timeline">
+                <div class="timeline-bar"></div>
+
+                <!-- TechSolutions -->
+                <div class="timeline-block">
+                    <div class="timeline-badge"></div>
+                    <div class="timeline-date">2024 - Presente</div>
+                    <div class="timeline-content-card"><br>
+                        <h3 class="exp-role lang-es">Desarrollador Full-Stack Lead</h3>
+                        <h3 class="exp-role lang-en">Lead Full-Stack Developer</h3>
+
+                        <h4 class="exp-company"><a href="#" onclick="return false;">TechSolutions Global</a></h4>
+
+                        <ul class="exp-bullet-list lang-es">
+                            <li>Lidero el desarrollo de plataformas SaaS multi-tenant y sistemas ERP robustos.</li>
+                            <li>Optimización de rendimiento web, reduciendo tiempos de carga de interfaces complejas en
+                                un 40%.</li>
+                            <li>Diseño y despliegue de pipelines CI/CD automatizados en AWS.</li>
+                        </ul>
+                        <ul class="exp-bullet-list lang-en">
+                            <li>Leading the development of multi-tenant SaaS platforms and robust ERP systems.</li>
+                            <li>Optimizing web application performance, reducing interface loading times by 40%.</li>
+                            <li>Designing and deploying automated CI/CD pipelines on AWS.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Innova -->
+                <div class="timeline-block">
+                    <div class="timeline-badge"></div>
+                    <div class="timeline-date">2022 - 2024</div>
+                    <div class="timeline-content-card">
+                        <h3 class="exp-role lang-es">Desarrollador Front-End</h3>
+                        <h3 class="exp-role lang-en">Front-End Developer</h3>
+
+                        <h4 class="exp-company"><a href="#" onclick="return false;">Innova Web Agency</a></h4>
+
+                        <ul class="exp-bullet-list lang-es">
+                            <li>Creación de aplicaciones web interactivas SPA y SSR utilizando React y Next.js
+                                orientadas al usuario final.</li>
+                            <li>Diseño e implementación de un sistema de componentes unificado, mejorando la coherencia
+                                visual y la reutilización de código.</li>
+                        </ul>
+                        <ul class="exp-bullet-list lang-en">
+                            <li>Building interactive SPA and SSR web applications utilizing React and Next.js.</li>
+                            <li>Designing and implementing a unified components library system, improving visual
+                                consistency and code reusability.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- DataSystems -->
+                <div class="timeline-block">
+                    <div class="timeline-badge"></div>
+                    <div class="timeline-date">2018 - 2022</div>
+                    <div class="timeline-content-card">
+                        <h3 class="exp-role lang-es">Desarrollador Backend Senior</h3>
+                        <h3 class="exp-role lang-en">Senior Backend Developer</h3>
+
+                        <h4 class="exp-company"><a href="#" onclick="return false;">DataSystems Inc.</a></h4>
+
+                        <ul class="exp-bullet-list lang-es">
+                            <li>Diseño de arquitecturas backend escalables, sincronización de bases de datos en tiempo
+                                real y optimización de esquemas complejos.</li>
+                            <li>Automatización de scripts de administración de sistemas y monitoreo de APIs mediante
+                                tareas cron programadas.</li>
+                        </ul>
+                        <ul class="exp-bullet-list lang-en">
+                            <li>Designing scalable backend architectures, real-time database syncing, and complex schema
+                                optimization.</li>
+                            <li>Automating systems administration tasks and APIs monitoring scripts utilizing cron
+                                schedules.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Freelance / startups -->
+                <div class="timeline-block">
+                    <div class="timeline-badge"></div>
+                    <div class="timeline-date">2012 - 2018</div>
+                    <div class="timeline-content-card">
+                        <h3 class="exp-role lang-es">Desarrollador Full-Stack</h3>
+                        <h3 class="exp-role lang-en">Full-Stack Developer</h3>
+
+                        <h4 class="exp-company"><a href="#" onclick="return false;">Freelance &amp; Tech Startups</a>
+                        </h4>
+
+                        <ul class="exp-bullet-list lang-es">
+                            <li>Diseño y desarrollo a medida de aplicaciones de misión crítica y sistemas ERP adaptados
+                                para clientes globales.</li>
+                            <li>Integración de servicios de pasarelas de pago seguro y modelado de bases de datos
+                                relacionales en MySQL y PostgreSQL.</li>
+                        </ul>
+                        <ul class="exp-bullet-list lang-en">
+                            <li>Designing and developing custom mission-critical applications and ERP systems tailored
+                                for global clients.</li>
+                            <li>Integrating secure payment gateways and relational database schema designs in MySQL and
+                                PostgreSQL.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certificaciones" class="section certifications-section">
+            <div class="section-header">
+                <span class="section-tag lang-es">Credenciales</span>
+                <span class="section-tag lang-en">Credentials</span>
+
+                <h2 class="section-title lang-es">Certificaciones</h2>
+                <h2 class="section-title lang-en">Certifications</h2>
+
+                <p class="section-desc lang-es">Validaciones profesionales que avalan mis conocimientos avanzados en
+                    ingeniería de software e Inteligencia Artificial.</p>
+                <p class="section-desc lang-en">Official professional credentials validating specialized knowledge in
+                    software engineering and Artificial Intelligence.</p>
+            </div>
+
+            <div class="certifications-grid">
+                <!-- Cert IBM AI -->
+                <div class="cert-card" style="grid-column: span 2;">
+                    <div class="cert-image-container"
+                        style="background-color: #0b1120; display: flex; align-items: center; justify-content: center; height: 180px;">
+                        <div style="font-size: 3rem; font-weight: 800; color: #0f62fe; letter-spacing: -2px;">IBM <span
+                                style="color: var(--primary-green);">AI</span></div>
+                    </div>
+                    <div class="cert-content">
+                        <h3 class="lang-es">Desarrollo de IA Certificado por IBM</h3>
+                        <h3 class="lang-en">IBM Certified AI Developer</h3>
+
+                        <p class="cert-issuer">IBM Professional Credential</p>
+
+                        <p class="bio-text lang-es"
+                            style="font-size: 0.9rem; margin-bottom: 16px; color: var(--text-muted);">
+                            Credencial Profesional para el Desarrollo e Integración Avanzada de Aplicaciones de
+                            Inteligencia Artificial. Acredita amplios conocimientos en la integración de modelos de
+                            lenguaje grandes (LLMs), ingeniería de prompts y automatizaciones inteligentes.
+                        </p>
+                        <p class="bio-text lang-en"
+                            style="font-size: 0.9rem; margin-bottom: 16px; color: var(--text-muted);">
+                            Professional Credential for Advanced AI Application Development &amp; Integration. Validates
+                            deep expertise in integrating Large Language Models (LLMs), prompt engineering, and building
+                            custom automation pipelines.
+                        </p>
+
+                        <a href="https://www.credly.com/" target="_blank" rel="noopener noreferrer" class="cert-link"
+                            style="font-weight: 700; color: var(--primary-green);">
+                            <span class="lang-es">Validar Credencial en Credly ↗</span>
+                            <span class="lang-en">Validate Credential on Credly ↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="proyectos" class="section projects-section">
+            <div class="section-header">
+                <span class="section-tag lang-es">Proyectos Recientes</span>
+                <span class="section-tag lang-en">Recent Work</span>
+
+                <h2 class="section-title lang-es">Portafolio en Acción</h2>
+                <h2 class="section-title lang-en">Portfolio in Action</h2>
+
+                <p class="section-desc lang-es">Una muestra de cómo combino herramientas de desarrollo, despliegue y
+                    control de versiones para construir soluciones robustas y eficientes.</p>
+                <p class="section-desc lang-en">A demonstration of how I combine development utilities, deployment
+                    tools, and version control to build efficient and scalable systems.</p>
+            </div>
+
+            <!-- Projects Filter Bar -->
+            <div class="projects-filter-container">
+                <div class="projects-filter" id="projects-filter">
+                    <button class="filter-btn active" data-filter="all">
+                        <span class="lang-es">Todos</span>
+                        <span class="lang-en">All</span>
+                    </button>
+                    <button class="filter-btn" data-filter="filter-frontend">Frontend / Fullstack</button>
+                    <button class="filter-btn" data-filter="filter-backend">Backend &amp; APIs</button>
+                    <button class="filter-btn" data-filter="filter-devops">AI &amp; DevOps</button>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+                <!-- Project 1: TopMedica -->
+                <article class="project-card filter-frontend" data-project-file="projects/topmedica.html">
+                    <div class="project-img-wrapper">
+                        <div class="project-card-img"
+                            style="background: linear-gradient(135deg, #1e1b4b 0%, #311042 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
+                            🏥</div>
+                        <div class="project-card-overlay">
+                            <span class="project-card-category">SaaS ERP Médico</span>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>TopMedica ERP</h3>
+                        <p class="lang-es">SaaS ERP Médico multi-tenant con sincronización de datos en tiempo real,
+                            cumplimiento normativo médico y capas de seguridad Supabase RLS.</p>
+                        <p class="lang-en">Multi-tenant healthcare ERP featuring real-time data sync, medical code
+                            compliance, and advanced Supabase RLS security layers.</p>
+
+                        <button class="btn btn-secondary btn-card-details">
+                            <span class="lang-es">Saber Más</span>
+                            <span class="lang-en">Learn More</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 2: VickyOn -->
+                <article class="project-card filter-backend" data-project-file="projects/vickyon.html">
+                    <div class="project-img-wrapper">
+                        <div class="project-card-img"
+                            style="background: linear-gradient(135deg, #022c22 0%, #064e3b 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
+                            ⚙️</div>
+                        <div class="project-card-overlay">
+                            <span class="project-card-category">Automation Pipeline</span>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>VickyOn Automation</h3>
+                        <p class="lang-es">Pipeline de automatización de procesos en segundo plano de misión crítica con
+                            manejo de errores inteligente, controles de estado de caché y bypass de OTP.</p>
+                        <p class="lang-en">Mission-critical background process automation pipeline with smart
+                            error-handling, caching state controls, and OTP bypass systems.</p>
+
+                        <button class="btn btn-secondary btn-card-details">
+                            <span class="lang-es">Saber Más</span>
+                            <span class="lang-en">Learn More</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 3: AuctionVision AI -->
+                <article class="project-card filter-devops" data-project-file="projects/auctionvision-ai.html">
+                    <div class="project-img-wrapper">
+                        <div class="project-card-img"
+                            style="background: linear-gradient(135deg, #581c87 0%, #3b0764 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
+                            👁️</div>
+                        <div class="project-card-overlay">
+                            <span class="project-card-category">Computer Vision / AI</span>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>AuctionVision AI</h3>
+                        <p class="lang-es">Aplicación de monitoreo de transmisiones en tiempo real mediante modelos de
+                            visión YOLOv8 y OCR para procesar y valorar coleccionables vía WebSockets.</p>
+                        <p class="lang-en">Real-time stream monitoring application using YOLOv8 computer vision models
+                            and OCR to process and value collectibles via live WebSockets.</p>
+
+                        <button class="btn btn-secondary btn-card-details">
+                            <span class="lang-es">Saber Más</span>
+                            <span class="lang-en">Learn More</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 4: ClaimerBox -->
+                <article class="project-card filter-frontend" data-project-file="projects/claimerbox.html">
+                    <div class="project-img-wrapper">
+                        <div class="project-card-img"
+                            style="background: linear-gradient(135deg, #172554 0%, #1e3a8a 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
+                            📦</div>
+                        <div class="project-card-overlay">
+                            <span class="project-card-category">SaaS Insurance</span>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>ClaimerBox SaaS</h3>
+                        <p class="lang-es">Plataforma SaaS para la gestión de reclamaciones de seguros que automatiza la
+                            entrada de documentos complejos y acelera los tiempos de procesamiento.</p>
+                        <p class="lang-en">SaaS platform for insurance claims management that automates complex document
+                            intake and accelerates processing times.</p>
+
+                        <button class="btn btn-secondary btn-card-details">
+                            <span class="lang-es">Saber Más</span>
+                            <span class="lang-en">Learn More</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 5: MVLWa -->
+                <article class="project-card filter-backend" data-project-file="projects/mvlwa.html">
+                    <div class="project-img-wrapper">
+                        <div class="project-card-img"
+                            style="background: linear-gradient(135deg, #111 0%, #333 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
+                            💬</div>
+                        <div class="project-card-overlay">
+                            <span class="project-card-category">WhatsApp API</span>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>MVLWa Automation</h3>
+                        <p class="lang-es">Motor de automatización y pasarela webhook para la API oficial de WhatsApp
+                            Cloud, optimizando el envío de mensajes masivos y chatbots.</p>
+                        <p class="lang-en">Specialized WhatsApp Cloud API messaging orchestrator and webhook handler for
+                            enterprise CRM pipelines.</p>
+
+                        <button class="btn btn-secondary btn-card-details">
+                            <span class="lang-es">Saber Más</span>
+                            <span class="lang-en">Learn More</span>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Habilidades Section -->
+        <section id="habilidades" class="section skills-section">
+            <div class="section-header">
+                <span class="section-tag lang-es">Competencias</span>
+                <span class="section-tag lang-en">Skills</span>
+
+                <h2 class="section-title lang-es">Habilidades Técnicas</h2>
+                <h2 class="section-title lang-en">Technical Skills</h2>
+
+                <p class="section-desc lang-es">Mi stack de desarrollo e infraestructura enfocado en la entrega
+                    continua, rendimiento óptimo y mantenibilidad.</p>
+                <p class="section-desc lang-en">My development and infrastructure stack focused on continuous delivery,
+                    performance optimization, and clean code.</p>
+            </div>
+
+            <div class="skills-categories-grid">
+                <!-- Category 1 -->
+                <div class="skills-card">
+                    <h3 class="lang-es">Desarrollo Core</h3>
+                    <h3 class="lang-en">Core Development</h3>
+
+                    <div class="tech-pills-row">
+                        <div class="tech-pill" title="HTML5 / CSS3 / ES6+"
+                            style="background: #0f172a; border: 1px solid var(--border-color); color: var(--text-main); font-weight: 500; font-size: 0.9rem; padding: 6px 16px;">
+                            HTML5 / CSS3 / ES6+
+                        </div>
+                        <div class="tech-pill" title="React.js & Next.js"
+                            style="background: #0f172a; border: 1px solid var(--border-color); color: var(--text-main); font-weight: 500; font-size: 0.9rem; padding: 6px 16px;">
+                            React.js &amp; Next.js
+                        </div>
+                        <div class="tech-pill" title="Node.js & Express"
+                            style="background: #0f172a; border: 1px solid var(--border-color); color: var(--text-main); font-weight: 500; font-size: 0.9rem; padding: 6px 16px;">
+                            Node.js &amp; Express
+                        </div>
+                    </div>
+                    <div style="margin-top: 24px; display: flex; flex-direction: column; gap: 16px;">
+                        <div>
+                            <div
+                                style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">
+                                <span class="lang-es">Maquetación y JavaScript</span>
+                                <span class="lang-en">Layout &amp; JavaScript</span>
+                                <span style="color: var(--primary-green);">95%</span>
+                            </div>
+                            <div
+                                style="height: 6px; background-color: rgba(255,255,255,0.05); border-radius: 50px; overflow: hidden;">
+                                <div
+                                    style="height: 100%; width: 95%; background-color: var(--primary-green); border-radius: 50px;">
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div
+                                style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">
+                                <span class="lang-es">Desarrollo de SPAs y SSR (React)</span>
+                                <span class="lang-en">SPAs &amp; SSR Development (React)</span>
+                                <span style="color: var(--primary-green);">90%</span>
+                            </div>
+                            <div
+                                style="height: 6px; background-color: rgba(255,255,255,0.05); border-radius: 50px; overflow: hidden;">
+                                <div
+                                    style="height: 100%; width: 90%; background-color: var(--primary-green); border-radius: 50px;">
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div
+                                style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">
+                                <span class="lang-es">APIs RESTful y Backend (Node.js)</span>
+                                <span class="lang-en">RESTful APIs &amp; Backend (Node.js)</span>
+                                <span style="color: var(--primary-green);">85%</span>
+                            </div>
+                            <div
+                                style="height: 6px; background-color: rgba(255,255,255,0.05); border-radius: 50px; overflow: hidden;">
+                                <div
+                                    style="height: 100%; width: 85%; background-color: var(--primary-green); border-radius: 50px;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="skills-card">
+                    <h3 class="lang-es">Infraestructura &amp; CI/CD</h3>
+                    <h3 class="lang-en">Infrastructure &amp; CI/CD</h3>
+
+                    <div class="tech-pills-row">
+                        <div class="tech-pill" title="Control de Versiones (Git)"
+                            style="background: #0f172a; border: 1px solid var(--border-color); color: var(--text-main); font-weight: 500; font-size: 0.9rem; padding: 6px 16px;">
+                            Git Flow / GitHub
+                        </div>
+                        <div class="tech-pill" title="Despliegue Continuo"
+                            style="background: #0f172a; border: 1px solid var(--border-color); color: var(--text-main); font-weight: 500; font-size: 0.9rem; padding: 6px 16px;">
+                            Vercel / Netlify
+                        </div>
+                        <div class="tech-pill" title="Serverless &amp; Cloud"
+                            style="background: #0f172a; border: 1px solid var(--border-color); color: var(--text-main); font-weight: 500; font-size: 0.9rem; padding: 6px 16px;">
+                            AWS / Docker
+                        </div>
+                    </div>
+                    <div style="margin-top: 24px; display: flex; flex-direction: column; gap: 16px;">
+                        <div>
+                            <div
+                                style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">
+                                <span class="lang-es">Pipelines de Integración (Git/GitHub Actions)</span>
+                                <span class="lang-en">Integration Pipelines (Git/GitHub Actions)</span>
+                                <span style="color: var(--primary-green);">95%</span>
+                            </div>
+                            <div
+                                style="height: 6px; background-color: rgba(255,255,255,0.05); border-radius: 50px; overflow: hidden;">
+                                <div
+                                    style="height: 100%; width: 95%; background-color: var(--primary-green); border-radius: 50px;">
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div
+                                style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">
+                                <span class="lang-es">Despliegues Automáticos y DNS</span>
+                                <span class="lang-en">Automated Deployments &amp; DNS Settings</span>
+                                <span style="color: var(--primary-green);">90%</span>
+                            </div>
+                            <div
+                                style="height: 6px; background-color: rgba(255,255,255,0.05); border-radius: 50px; overflow: hidden;">
+                                <div
+                                    style="height: 100%; width: 90%; background-color: var(--primary-green); border-radius: 50px;">
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div
+                                style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">
+                                <span class="lang-es">Arquitecturas Cloud y Contenedores</span>
+                                <span class="lang-en">Cloud Architectures &amp; Containers</span>
+                                <span style="color: var(--primary-green);">80%</span>
+                            </div>
+                            <div
+                                style="height: 6px; background-color: rgba(255,255,255,0.05); border-radius: 50px; overflow: hidden;">
+                                <div
+                                    style="height: 100%; width: 80%; background-color: var(--primary-green); border-radius: 50px;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="section contact-section">
+            <div class="section-header">
+                <span class="section-tag lang-es">Contacto</span>
+                <span class="section-tag lang-en">Contact</span>
+
+                <h2 class="section-title lang-es">Hagamos Algo Impresionante</h2>
+                <h2 class="section-title lang-en">Let's Build Something Awesome</h2>
+
+                <p class="section-desc lang-es">¿Tienes una propuesta de proyecto, vacante o duda técnica? Completa el
+                    formulario de abajo y te responderé en menos de 24 horas.</p>
+                <p class="section-desc lang-en">Do you have a project proposal, job opening, or technical question? Fill
+                    out the form below and I'll reply within 24 hours.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-cards-grid">
+
+                    <!-- WhatsApp Info -->
+                    <div class="contact-info-block">
+                        <div class="contact-info-icon"
+                            style="background-color: rgba(37, 211, 102, 0.1); color: #25d366; display: flex; align-items: center; justify-content: center;">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M12.01 2.005c-5.502 0-9.979 4.477-9.979 9.979 0 1.758.455 3.41 1.254 4.853L2.005 22l5.31-1.393a9.929 9.929 0 0 0 4.695 1.18c5.502 0 9.979-4.477 9.979-9.98 0-2.66-1.036-5.16-2.919-7.042A9.914 9.914 0 0 0 12.01 2.005zm0 1.637c2.227 0 4.321.867 5.898 2.445 1.577 1.577 2.445 3.671 2.445 5.898 0 4.598-3.74 8.337-8.343 8.337a8.27 8.27 0 0 1-4.225-1.155l-.303-.18-3.14.823.838-3.061-.197-.314a8.28 8.28 0 0 1-1.274-4.45c0-4.598 3.74-8.337 8.343-8.337zm4.72 11.233c-.26-.13-1.53-.755-1.768-.842-.237-.087-.41-.13-.583.13-.173.26-.67.842-.821 1.015-.152.173-.303.195-.563.065a7.079 7.079 0 0 1-2.09-1.29 7.8 7.8 0 0 1-1.444-1.798c-.152-.26-.016-.4.114-.529.117-.117.26-.303.39-.454.13-.152.173-.26.26-.433.086-.173.043-.325-.022-.455-.065-.13-.583-1.405-.8-1.925-.21-.51-.442-.442-.605-.45h-.518c-.173 0-.454.065-.691.325-.238.26-.908.887-.908 2.162 0 1.275.929 2.507 1.059 2.68.13.173 1.828 2.79 4.428 3.914.618.267 1.1.427 1.477.547.621.197 1.185.169 1.632.102.498-.074 1.53-.627 1.746-1.232.217-.606.217-1.125.152-1.232-.065-.108-.238-.173-.498-.303z" />
+                            </svg>
+                        </div>
+                        <div class="contact-info-details">
+                            <h3>WhatsApp</h3>
+                            <p class="lang-es">
+                                <a href="https://wa.me/14695596166?text=Hola%20Carlos,%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20que%20hablemos."
+                                    target="_blank" rel="noopener noreferrer">+1 (469) 559-6166</a>
+                            </p>
+                            <p class="lang-en">
+                                <a href="https://wa.me/14695596166?text=Hi%20Carlos,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect."
+                                    target="_blank" rel="noopener noreferrer">+1 (469) 559-6166</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Location Info -->
+                    <div class="contact-info-block">
+                        <div class="contact-info-icon">📍</div>
+                        <div class="contact-info-details">
+                            <h3 class="lang-es">Ubicación</h3>
+                            <h3 class="lang-en">Location</h3>
+
+                            <p class="lang-es">Texas, Estados Unidos</p>
+                            <p class="lang-es">Remoto disponible a nivel mundial</p>
+
+                            <p class="lang-en">Texas, United States</p>
+                            <p class="lang-en">Remote worldwide available</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form" data-email="ZmVsaWNvYWNoQGdtYWlsLmNvbQ==" method="POST"
+                        novalidate>
+                        <input type="hidden" name="_captcha" value="false">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label lang-es">Nombre</label>
+                                <label for="name" class="form-label lang-en">Name</label>
+
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Name" required>
+
+                                <span class="error-message lang-es" id="error-name">Por favor, ingresa tu nombre.</span>
+                                <span class="error-message lang-en" id="error-name">Please enter your name.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" name="email" class="form-input"
+                                    placeholder="your@email.com" required>
+
+                                <span class="error-message lang-es" id="error-email">Por favor, ingresa un correo
+                                    electrónico válido.</span>
+                                <span class="error-message lang-en" id="error-email">Please enter a valid email
+                                    address.</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label lang-es">Asunto</label>
+                            <label for="subject" class="form-label lang-en">Subject</label>
+
+                            <input type="text" id="subject" name="subject" class="form-input" placeholder="Subject"
+                                required>
+
+                            <span class="error-message lang-es" id="error-subject">Por favor, ingresa un asunto.</span>
+                            <span class="error-message lang-en" id="error-subject">Please enter a subject.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label lang-es">Mensaje</label>
+                            <label for="message" class="form-label lang-en">Message</label>
+
+                            <textarea id="message" name="message" class="form-input text-area"
+                                placeholder="Write your message here..." required></textarea>
+
+                            <span class="error-message lang-es" id="error-message">Por favor, escribe tu mensaje.</span>
+                            <span class="error-message lang-en" id="error-message">Please enter your message.</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit" id="btn-submit-form">
+                            <span class="lang-es">Enviar Mensaje</span>
+                            <span class="lang-en">Send Message</span>
+                            <span class="submit-icon">✉</span>
+                        </button>
+                    </form>
+
+                    <!-- Alert Notification Box -->
+                    <div id="form-alert" class="form-alert hidden">
+                        <div class="alert-content">
+                            <span id="alert-icon"></span>
+                            <span id="alert-text"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#inicio" class="footer-logo">Feli<span class="logo-accent">Maker</span></a>
+
+                <p class="lang-es">Estructura modular, código auditable y despliegues optimizados en vivo.</p>
+                <p class="lang-en">Modular structures, auditable code, and optimized live deployments.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="lang-es">Navegación</h4>
+                <h4 class="lang-en">Navigation</h4>
+
+                <ul>
+                    <li>
+                        <a href="#inicio">
+                            <span class="lang-es">Inicio</span>
+                            <span class="lang-en">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#hub">
+                            <span class="lang-es">Verificación</span>
+                            <span class="lang-en">Verification</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#trayectoria">
+                            <span class="lang-es">Trayectoria</span>
+                            <span class="lang-en">Journey</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#proyectos">
+                            <span class="lang-es">Proyectos</span>
+                            <span class="lang-en">Projects</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="lang-es">Enlaces de Verificación</h4>
+                <h4 class="lang-en">Verification Links</h4>
+
+                <ul>
+                    <li><a href="https://github.com/felimaker" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://vercel.com/" target="_blank" rel="noopener noreferrer">Vercel</a></li>
+                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="lang-es">&copy; 2026 Carlos. Todos los derechos reservados. Desarrollado con HTML5 semántico, CSS3
+                Vanilla y JS.</p>
+            <p class="lang-en">&copy; 2026 Carlos. All rights reserved. Developed with clean semantic HTML5, CSS3
+                Vanilla, and JS.</p>
+
+            <a href="#inicio" class="back-to-top" id="back-to-top" aria-label="Volver arriba / Back to top">↑</a>
+        </div>
+    </footer>
+
+    <!-- Modern Vanilla JS Modal Structure -->
+    <div id="project-modal" class="modal-backdrop hidden">
+        <div class="modal-container">
+            <button class="modal-close-btn" id="modal-close" aria-label="Cerrar detalles / Close details">×</button>
+            <div class="modal-body-content" id="modal-content-area">
+                <!-- Contenido cargado dinámicamente -->
+                <div class="modal-spinner"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/14695596166?text=Hola%20Carlos,%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20que%20hablemos."
+        target="_blank" rel="noopener noreferrer" class="whatsapp-float lang-es" aria-label="Escríbeme por WhatsApp">
+        <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M12.01 2.005c-5.502 0-9.979 4.477-9.979 9.979 0 1.758.455 3.41 1.254 4.853L2.005 22l5.31-1.393a9.929 9.929 0 0 0 4.695 1.18c5.502 0 9.979-4.477 9.979-9.98 0-2.66-1.036-5.16-2.919-7.042A9.914 9.914 0 0 0 12.01 2.005zm0 1.637c2.227 0 4.321.867 5.898 2.445 1.577 1.577 2.445 3.671 2.445 5.898 0 4.598-3.74 8.337-8.343 8.337a8.27 8.27 0 0 1-4.225-1.155l-.303-.18-3.14.823.838-3.061-.197-.314a8.28 8.28 0 0 1-1.274-4.45c0-4.598 3.74-8.337 8.343-8.337zm4.72 11.233c-.26-.13-1.53-.755-1.768-.842-.237-.087-.41-.13-.583.13-.173.26-.67.842-.821 1.015-.152.173-.303.195-.563.065a7.079 7.079 0 0 1-2.09-1.29 7.8 7.8 0 0 1-1.444-1.798c-.152-.26-.016-.4.114-.529.117-.117.26-.303.39-.454.13-.152.173-.26.26-.433.086-.173.043-.325-.022-.455-.065-.13-.583-1.405-.8-1.925-.21-.51-.442-.442-.605-.45h-.518c-.173 0-.454.065-.691.325-.238.26-.908.887-.908 2.162 0 1.275.929 2.507 1.059 2.68.13.173 1.828 2.79 4.428 3.914.618.267 1.1.427 1.477.547.621.197 1.185.169 1.632.102.498-.074 1.53-.627 1.746-1.232.217-.606.217-1.125.152-1.232-.065-.108-.238-.173-.498-.303z" />
+        </svg>
+    </a>
+    <a href="https://wa.me/14695596166?text=Hi%20Carlos,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect."
+        target="_blank" rel="noopener noreferrer" class="whatsapp-float lang-en" aria-label="Message me on WhatsApp">
+        <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M12.01 2.005c-5.502 0-9.979 4.477-9.979 9.979 0 1.758.455 3.41 1.254 4.853L2.005 22l5.31-1.393a9.929 9.929 0 0 0 4.695 1.18c5.502 0 9.979-4.477 9.979-9.98 0-2.66-1.036-5.16-2.919-7.042A9.914 9.914 0 0 0 12.01 2.005zm0 1.637c2.227 0 4.321.867 5.898 2.445 1.577 1.577 2.445 3.671 2.445 5.898 0 4.598-3.74 8.337-8.343 8.337a8.27 8.27 0 0 1-4.225-1.155l-.303-.18-3.14.823.838-3.061-.197-.314a8.28 8.28 0 0 1-1.274-4.45c0-4.598 3.74-8.337 8.343-8.337zm4.72 11.233c-.26-.13-1.53-.755-1.768-.842-.237-.087-.41-.13-.583.13-.173.26-.67.842-.821 1.015-.152.173-.303.195-.563.065a7.079 7.079 0 0 1-2.09-1.29 7.8 7.8 0 0 1-1.444-1.798c-.152-.26-.016-.4.114-.529.117-.117.26-.303.39-.454.13-.152.173-.26.26-.433.086-.173.043-.325-.022-.455-.065-.13-.583-1.405-.8-1.925-.21-.51-.442-.442-.605-.45h-.518c-.173 0-.454.065-.691.325-.238.26-.908.887-.908 2.162 0 1.275.929 2.507 1.059 2.68.13.173 1.828 2.79 4.428 3.914.618.267 1.1.427 1.477.547.621.197 1.185.169 1.632.102.498-.074 1.53-.627 1.746-1.232.217-.606.217-1.125.152-1.232-.065-.108-.238-.173-.498-.303z" />
+        </svg>
+    </a>
+
+    <!-- Print CV Template -->
+    <div id="cv-print-template">
+        <!-- Header -->
+        <div class="cv-header">
+            <div class="cv-title-section">
+                <h1 class="cv-name">Carlos Molano</h1>
+                <p class="cv-subtitle lang-es">Ingeniero Full Stack Senior &amp; Ingeniero de Soluciones de IA</p>
+                <p class="cv-subtitle lang-en">Senior Full Stack Developer &amp; AI Solutions Engineer</p>
+            </div>
+            <div class="cv-contact-info">
+                <p>Email: <a href="#" class="protected-email"
+                        data-email="ZmVsaWNvYWNoQGdtYWlsLmNvbQ==">felicoach@gmail.com</a></p>
+                <p>Tel: <a href="tel:+14695596166">+1 (469) 559-6166</a></p>
+                <p>Web: <a href="https://felimaker.com">felimaker.com</a></p>
+                <p>GitHub: <a href="https://github.com/felimaker" target="_blank">github.com/felimaker</a></p>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="cv-section">
+            <h2 class="cv-section-title lang-es">Resumen Profesional</h2>
+            <h2 class="cv-section-title lang-en">Professional Summary</h2>
+            <p class="cv-summary lang-es">
+                Ingeniero de Soluciones de IA y Desarrollador Full-Stack Senior con más de 12 años de experiencia
+                práctica en la arquitectura, escalado y despliegue de aplicaciones de misión crítica. Especializado en
+                el desarrollo de plataformas SaaS multi-tenant, sistemas ERP robustos y la integración de modelos de IA
+                de última generación. Apasionado por la optimización del rendimiento y el diseño de sistemas escalables.
+            </p>
+            <p class="cv-summary lang-en">
+                AI Solutions Engineer &amp; Senior Full-Stack Developer with over 12 years of hands-on experience
+                architecting, scaling, and deploying mission-critical applications. Specialized in the development of
+                multi-tenant SaaS platforms, robust ERP systems, and the integration of state-of-the-art AI models.
+                Passionate about performance optimization and scalable systems design.
+            </p>
+        </div>
+
+        <!-- Experience -->
+        <div class="cv-section">
+            <h2 class="cv-section-title lang-es">Experiencia Laboral</h2>
+            <h2 class="cv-section-title lang-en">Work Experience</h2>
+
+            <!-- TechSolutions -->
+            <div class="cv-experience-item">
+                <div class="cv-exp-header">
+                    <span class="cv-exp-role lang-es">Desarrollador Full-Stack Lead</span>
+                    <span class="cv-exp-role lang-en">Lead Full-Stack Developer</span>
+                    <span class="cv-exp-company">TechSolutions Global</span>
+                    <span class="cv-exp-date">2024 - Presente / Present</span>
+                </div>
+                <ul class="cv-exp-list lang-es">
+                    <li>Lidero el desarrollo de plataformas SaaS multi-tenant y sistemas ERP robustos a medida.</li>
+                    <li>Optimización de rendimiento web, reduciendo tiempos de carga de interfaces complejas en un 40%.
+                    </li>
+                    <li>Diseño y despliegue de pipelines de integración y entrega continuas (CI/CD) automatizadas en
+                        AWS.</li>
+                </ul>
+                <ul class="cv-exp-list lang-en">
+                    <li>Leading the development of multi-tenant SaaS platforms and robust custom ERP systems.</li>
+                    <li>Optimizing web application performance, reducing interface loading times by 40%.</li>
+                    <li>Designing and deploying automated continuous integration/continuous delivery (CI/CD) pipelines
+                        on AWS.</li>
+                </ul>
+            </div>
+
+            <!-- Innova -->
+            <div class="cv-experience-item">
+                <div class="cv-exp-header">
+                    <span class="cv-exp-role lang-es">Desarrollador Front-End</span>
+                    <span class="cv-exp-role lang-en">Front-End Developer</span>
+                    <span class="cv-exp-company">Innova Web Agency</span>
+                    <span class="cv-exp-date">2022 - 2024</span>
+                </div>
+                <ul class="cv-exp-list lang-es">
+                    <li>Creación de aplicaciones web interactivas SPA y SSR utilizando React y Next.js orientadas al
+                        usuario final.</li>
+                    <li>Diseño e implementación de un sistema de componentes unificado, mejorando la coherencia visual y
+                        la reutilización de código.</li>
+                </ul>
+                <ul class="cv-exp-list lang-en">
+                    <li>Building interactive SPA and SSR web applications utilizing React and Next.js for end users.
+                    </li>
+                    <li>Designing and implementing a unified component library system, improving visual consistency and
+                        code reusability.</li>
+                </ul>
+            </div>
+
+            <!-- DataSystems -->
+            <div class="cv-experience-item">
+                <div class="cv-exp-header">
+                    <span class="cv-exp-role lang-es">Desarrollador Backend Senior</span>
+                    <span class="cv-exp-role lang-en">Senior Backend Developer</span>
+                    <span class="cv-exp-company">DataSystems Inc.</span>
+                    <span class="cv-exp-date">2018 - 2022</span>
+                </div>
+                <ul class="cv-exp-list lang-es">
+                    <li>Diseño de arquitecturas backend escalables, sincronización de bases de datos en tiempo real y
+                        optimización de esquemas complejos.</li>
+                    <li>Automatización de scripts de administración de sistemas y monitoreo de APIs mediante tareas cron
+                        programadas.</li>
+                </ul>
+                <ul class="cv-exp-list lang-en">
+                    <li>Designing scalable backend architectures, real-time database syncing, and complex schema
+                        optimization.</li>
+                    <li>Automating systems administration tasks and API monitoring scripts utilizing cron schedules.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Freelance -->
+            <div class="cv-experience-item">
+                <div class="cv-exp-header">
+                    <span class="cv-exp-role lang-es">Desarrollador Full-Stack</span>
+                    <span class="cv-exp-role lang-en">Full-Stack Developer</span>
+                    <span class="cv-exp-company">Freelance &amp; Tech Startups</span>
+                    <span class="cv-exp-date">2012 - 2018</span>
+                </div>
+                <ul class="cv-exp-list lang-es">
+                    <li>Diseño y desarrollo a medida de aplicaciones de misión crítica y sistemas ERP adaptados para
+                        clientes globales.</li>
+                    <li>Integración de pasarelas de pago seguro y modelado de bases de datos relacionales en MySQL y
+                        PostgreSQL.</li>
+                </ul>
+                <ul class="cv-exp-list lang-en">
+                    <li>Designing and developing custom mission-critical applications and ERP systems tailored for
+                        global clients.</li>
+                    <li>Integrating secure payment gateways and relational database schema designs in MySQL and
+                        PostgreSQL.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="cv-section">
+            <h2 class="cv-section-title lang-es">Habilidades Técnicas</h2>
+            <h2 class="cv-section-title lang-en">Technical Skills</h2>
+            <div class="cv-skills-grid">
+                <div>
+                    <h3 class="cv-skill-category-title lang-es">Desarrollo Core</h3>
+                    <h3 class="cv-skill-category-title lang-en">Core Development</h3>
+                    <div class="cv-skill-pills">
+                        <span class="cv-skill-pill">HTML5 / CSS3 / ES6+</span>
+                        <span class="cv-skill-pill">React.js &amp; Next.js</span>
+                        <span class="cv-skill-pill">Node.js &amp; Express</span>
+                        <span class="cv-skill-pill">TypeScript</span>
+                        <span class="cv-skill-pill">Python</span>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="cv-skill-category-title lang-es">Infraestructura &amp; CI/CD</h3>
+                    <h3 class="cv-skill-category-title lang-en">Infrastructure &amp; CI/CD</h3>
+                    <div class="cv-skill-pills">
+                        <span class="cv-skill-pill">Git Flow / GitHub</span>
+                        <span class="cv-skill-pill">Vercel / Netlify</span>
+                        <span class="cv-skill-pill">AWS Cloud</span>
+                        <span class="cv-skill-pill">Docker Containers</span>
+                        <span class="cv-skill-pill">PostgreSQL / MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Key Projects -->
+        <div class="cv-section">
+            <h2 class="cv-section-title lang-es">Proyectos Destacados</h2>
+            <h2 class="cv-section-title lang-en">Key Projects</h2>
+            <div class="cv-projects-grid">
+                <div class="cv-project-item">
+                    <h3 class="cv-project-title">AuctionVision AI</h3>
+                    <p class="cv-project-desc lang-es">Monitoreo en tiempo real con visión artificial YOLOv8 y OCR vía
+                        WebSockets.</p>
+                    <p class="cv-project-desc lang-en">Real-time stream monitoring using YOLOv8 computer vision and OCR
+                        via WebSockets.</p>
+                    <p class="cv-project-repo">GitHub: felimaker/auctionvision-ai</p>
+                </div>
+                <div class="cv-project-item">
+                    <h3 class="cv-project-title">ClaimerBox SaaS</h3>
+                    <p class="cv-project-desc lang-es">Automatización SaaS de gestión de reclamaciones de seguros y
+                        entrada de documentos.</p>
+                    <p class="cv-project-desc lang-en">SaaS platform for insurance claims management, automating
+                        document processing.</p>
+                    <p class="cv-project-repo">GitHub: felimaker/claimerbox</p>
+                </div>
+                <div class="cv-project-item">
+                    <h3 class="cv-project-title">MVLWa Automation</h3>
+                    <p class="cv-project-desc lang-es">Orquestación de WhatsApp Cloud API y webhook para integraciones
+                        CRM.</p>
+                    <p class="cv-project-desc lang-en">WhatsApp Cloud API orchestrator and webhook handler for
+                        enterprise CRM.</p>
+                    <p class="cv-project-repo">GitHub: felimaker/mvlwa</p>
+                </div>
+                <div class="cv-project-item">
+                    <h3 class="cv-project-title">Top Médica</h3>
+                    <p class="cv-project-desc lang-es">Plataforma de directorios médicos y reservas en tiempo real.</p>
+                    <p class="cv-project-desc lang-en">Medical directory platform and booking engine with real-time
+                        updates.</p>
+                    <p class="cv-project-repo">GitHub: felimaker/topmedica</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="cv-section">
+            <h2 class="cv-section-title lang-es">Certificaciones</h2>
+            <h2 class="cv-section-title lang-en">Certifications</h2>
+            <ul class="cv-exp-list lang-es">
+                <li>Desarrollo de IA Certificado por IBM (IBM Certified AI Developer)</li>
+            </ul>
+            <ul class="cv-exp-list lang-en">
+                <li>IBM Certified AI Developer</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Script Entry Point -->
+    <script src="script.js?v=13.0"></script>
+</body>
+
+</html>

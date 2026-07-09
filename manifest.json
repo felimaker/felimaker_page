@@ -1,0 +1,21 @@
+{
+  "name": "Carlos | Senior Full Stack & AI Engineer",
+  "short_name": "FeliMaker",
+  "description": "Portafolio profesional de Carlos - Senior Full Stack Developer & AI Solutions Engineer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a16",
+  "theme_color": "#0a0a16",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "developer_avatar.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

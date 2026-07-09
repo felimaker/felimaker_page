@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /backup_carlos/
+
+Sitemap: https://felimaker.com/sitemap.xml
