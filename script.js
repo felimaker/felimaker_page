@@ -555,28 +555,72 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================================================
-    // 9. Download CV in PDF (Browser Print Trigger)
+    // 9. Download CV in PDF (Modal Selector Trigger)
     // ==========================================================================
     const downloadCvBtn = document.getElementById('download-cv');
-    const cvDropdownContainer = document.getElementById('cv-dropdown-container');
-    if (downloadCvBtn && cvDropdownContainer) {
+    if (downloadCvBtn && modal && modalContentArea) {
         downloadCvBtn.addEventListener('click', (e) => {
             e.stopPropagation();
-            cvDropdownContainer.classList.toggle('active');
-        });
+            
+            // Open Modal
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Lock background scroll
+            
+            // Populate Modal Content with Premium CV options
+            modalContentArea.innerHTML = `
+                <div class="cv-modal-content">
+                    <h3 class="cv-modal-title">
+                        <span class="lang-es">Selecciona una Versión de CV</span>
+                        <span class="lang-en">Select a CV Version</span>
+                    </h3>
+                    <p class="cv-modal-subtitle">
+                        <span class="lang-es">Elige el estilo visual que mejor se adapte a tus necesidades de lectura o impresión.</span>
+                        <span class="lang-en">Choose the visual style that best matches your reading or printing needs.</span>
+                    </p>
+                    <div class="cv-options-grid">
+                        <a href="/cv/green.html" target="_blank" class="cv-card card-green" id="cv-card-green">
+                            <div class="cv-card-icon">🟢</div>
+                            <div class="cv-card-info">
+                                <h4 class="cv-card-title">
+                                    <span class="lang-es">Versión Verde (Emerald)</span>
+                                    <span class="lang-en">Green Version (Emerald)</span>
+                                </h4>
+                                <p class="cv-card-desc">
+                                    <span class="lang-es">Diseño profesional en verde esmeralda con una estética moderna e interactiva.</span>
+                                    <span class="lang-en">Professional design in emerald green with a modern and interactive aesthetic.</span>
+                                </p>
+                            </div>
+                            <div class="cv-card-action">
+                                <span class="lang-es">Ver CV Verde</span>
+                                <span class="lang-en">View Green CV</span>
+                            </div>
+                        </a>
+                        <a href="/cv/ver1.html" target="_blank" class="cv-card card-indigo" id="cv-card-indigo">
+                            <div class="cv-card-icon">🔵</div>
+                            <div class="cv-card-info">
+                                <h4 class="cv-card-title">
+                                    <span class="lang-es">Versión Clásica (Indigo)</span>
+                                    <span class="lang-en">Classic Version (Indigo)</span>
+                                </h4>
+                                <p class="cv-card-desc">
+                                    <span class="lang-es">Estilo tradicional en tono índigo, optimizado para impresión y lectura formal.</span>
+                                    <span class="lang-en">Traditional style in indigo tone, optimized for printing and formal reading.</span>
+                                </p>
+                            </div>
+                            <div class="cv-card-action">
+                                <span class="lang-es">Ver CV Clásico</span>
+                                <span class="lang-en">View Classic CV</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            `;
 
-        // Close dropdown when clicking outside
-        document.addEventListener('click', (e) => {
-            if (!cvDropdownContainer.contains(e.target)) {
-                cvDropdownContainer.classList.remove('active');
-            }
-        });
-
-        // Close dropdown when pressing Escape
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                cvDropdownContainer.classList.remove('active');
-            }
+            // Attach event listeners to close modal when clicking on a CV option
+            const greenCv = document.getElementById('cv-card-green');
+            const classicCv = document.getElementById('cv-card-indigo');
+            if (greenCv) greenCv.addEventListener('click', closeModal);
+            if (classicCv) classicCv.addEventListener('click', closeModal);
         });
     }
 

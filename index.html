@@ -34,7 +34,7 @@
     <meta name="theme-color" content="#0a0a16">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="manifest" href="manifest.json">
+    <link rel="manifest" href="/manifest.json">
 
     <!-- JSON-LD Structured Data for Person & ProfilePage -->
     <script type="application/ld+json">
@@ -92,7 +92,7 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
 
-    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="stylesheet" href="styles.css?v=13.0">
 </head>
 
@@ -225,49 +225,16 @@
                         <a href="#contacto" class="btn btn-secondary lang-es">Hablemos</a>
                         <a href="#contacto" class="btn btn-secondary lang-en">Let's Talk</a>
 
-                        <div class="dropdown-container" id="cv-dropdown-container" style="position: relative;">
-                            <button id="download-cv" class="btn btn-secondary"
-                                style="display: inline-flex; align-items: center; gap: 8px;">
-                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round"
-                                        d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                                </svg>
-                                <span class="lang-es">Descargar CV PDF</span>
-                                <span class="lang-en">Download CV PDF</span>
-                                <svg id="dropdown-chevron" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" style="margin-left: 2px; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-                                </svg>
-                            </button>
-                            <div class="dropdown-menu" id="cv-dropdown-menu">
-                                <a href="cv/green.html" target="_blank" class="dropdown-item">
-                                    <span class="dropdown-item-icon">🟢</span>
-                                    <div class="dropdown-item-details">
-                                        <span class="dropdown-item-title">
-                                            <span class="lang-es">Versión Verde (Emerald)</span>
-                                            <span class="lang-en">Green Version (Emerald)</span>
-                                        </span>
-                                        <span class="dropdown-item-desc">
-                                            <span class="lang-es">Diseño profesional en verde esmeralda</span>
-                                            <span class="lang-en">Professional design in emerald green</span>
-                                        </span>
-                                    </div>
-                                </a>
-                                <a href="cv/ver1.html" target="_blank" class="dropdown-item">
-                                    <span class="dropdown-item-icon">🔵</span>
-                                    <div class="dropdown-item-details">
-                                        <span class="dropdown-item-title">
-                                            <span class="lang-es">Versión Clásica (Indigo)</span>
-                                            <span class="lang-en">Classic Version (Indigo)</span>
-                                        </span>
-                                        <span class="dropdown-item-desc">
-                                            <span class="lang-es">Estilo tradicional en tono índigo</span>
-                                            <span class="lang-en">Traditional style in indigo tone</span>
-                                        </span>
-                                    </div>
-                                </a>
-                            </div>
-                        </div>
+                        <button id="download-cv" class="btn btn-secondary"
+                            style="display: inline-flex; align-items: center; gap: 8px;">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                            </svg>
+                            <span class="lang-es">Descargar CV PDF</span>
+                            <span class="lang-en">Download CV PDF</span>
+                        </button>
                     </div>
                 </div>
 
@@ -1553,7 +1520,7 @@
     </div>
 
     <!-- Script Entry Point -->
-    <script src="script.js?v=13.0"></script>
+    <script type="module" src="/script.js"></script>
 </body>
 
 </html>
