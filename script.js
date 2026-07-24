@@ -694,4 +694,14 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // ==========================================================================
+    // 13. Floating WhatsApp Button Vibration Timer
+    // ==========================================================================
+    setTimeout(() => {
+        const whatsappBtns = document.querySelectorAll('.whatsapp-float');
+        whatsappBtns.forEach(btn => {
+            btn.classList.add('whatsapp-vibrate');
+        });
+    }, 15000);
 });
