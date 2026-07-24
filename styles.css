@@ -2308,3 +2308,233 @@ body:not(.es-active) a.whatsapp-float.lang-en {
         transform: none !important;
     }
 }
+
+/* ==========================================================================
+   Interactive CV Dropdown Menu
+   ========================================================================== */
+.dropdown-container {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    margin-top: 12px;
+    background-color: rgba(13, 20, 37, 0.95); /* var(--bg-card) with higher opacity */
+    border: 1px solid var(--border-hover);
+    border-radius: var(--radius-sm);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(18, 214, 64, 0.05);
+    z-index: 1000;
+    min-width: 280px;
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    opacity: 0;
+}
+
+.dropdown-container.active .dropdown-menu {
+    display: flex;
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* For mobile where left: 50% might overflow, let's keep it centered or align to screen width */
+@media (max-width: 768px) {
+    .dropdown-menu {
+        left: 0;
+        right: 0;
+        transform: translateY(10px);
+        min-width: 100%;
+    }
+    .dropdown-container.active .dropdown-menu {
+        transform: translateY(0);
+    }
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px 20px;
+    transition: var(--transition-fast);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    text-align: left;
+    cursor: pointer;
+}
+
+.dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(18, 214, 64, 0.08);
+    border-left: 3px solid var(--primary-green);
+    padding-left: 17px; /* compensate border width to avoid text shifting */
+}
+
+.dropdown-item-icon {
+    font-size: 1.25rem;
+    line-height: 1.2;
+    margin-top: 2px;
+}
+
+.dropdown-item-details {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.dropdown-item-title {
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-main);
+    transition: var(--transition-fast);
+}
+
+.dropdown-item:hover .dropdown-item-title {
+    color: var(--primary-green);
+}
+
+.dropdown-item-desc {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
+/* Chevron Rotation on Open */
+.dropdown-container.active #dropdown-chevron {
+    transform: rotate(180deg);
+    color: var(--primary-green);
+}
+
+/* ==========================================================================
+   Certification Details in Modal Custom Styles
+   ========================================================================== */
+.cert-modal-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-hover);
+}
+
+.cert-modal-badge {
+    font-family: var(--font-display);
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cert-modal-meta {
+    display: flex;
+    flex-direction: column;
+}
+
+.cert-modal-title {
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+    background: linear-gradient(135deg, var(--text-main) 30%, var(--primary-green) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cert-modal-issuer {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.courses-container {
+    margin-top: 30px;
+}
+
+.courses-title {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+@media (min-width: 640px) {
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.course-item-card {
+    background: rgba(255, 255, 255, 0.01);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    transition: var(--transition-fast);
+}
+
+.course-item-card:hover {
+    border-color: var(--primary-green-glow);
+    background: rgba(255, 255, 255, 0.03);
+    transform: translateX(4px);
+    box-shadow: 0 4px 20px rgba(18, 214, 64, 0.05);
+}
+
+.course-number {
+    background: rgba(18, 214, 64, 0.1);
+    color: var(--primary-green);
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 2px 8px;
+    border-radius: 4px;
+    min-width: 28px;
+    text-align: center;
+    margin-top: 2px;
+}
+
+.course-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.course-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-main);
+    line-height: 1.4;
+}
+
+.course-tag {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}

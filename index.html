@@ -49,7 +49,7 @@
         "image": "https://felimaker.com/assets/img/profile.jpeg",
         "sameAs": [
           "https://github.com/felimaker",
-          "https://www.linkedin.com/"
+          "https://www.linkedin.com/in/carlosmolano-felimaker"
         ],
         "address": {
           "@type": "PostalAddress",
@@ -178,8 +178,10 @@
                     <span class="hero-badge lang-es">Disponible para nuevos proyectos</span>
                     <span class="hero-badge lang-en">Open for opportunities</span>
 
-                    <h1 class="hero-title lang-es">Hola, soy Carlos</h1>
-                    <h1 class="hero-title lang-en">Hi, I'm Carlos</h1>
+                    <h1 class="hero-title">
+                        <span class="lang-es">Hola, soy Carlos</span>
+                        <span class="lang-en">Hi, I'm Carlos</span>
+                    </h1>
 
                     <div class="typed-text-container">
                         <span class="typed-intro lang-es">Especialista en</span>
@@ -207,7 +209,7 @@
                                     d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
                             </svg>
                         </a>
-                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                        <a href="https://www.linkedin.com/in/carlosmolano-felimaker" target="_blank" rel="noopener noreferrer"
                             class="social-icon" aria-label="LinkedIn">
                             <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
                                 <path
@@ -223,16 +225,49 @@
                         <a href="#contacto" class="btn btn-secondary lang-es">Hablemos</a>
                         <a href="#contacto" class="btn btn-secondary lang-en">Let's Talk</a>
 
-                        <button id="download-cv" class="btn btn-secondary"
-                            style="display: inline-flex; align-items: center; gap: 8px;">
-                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                            </svg>
-                            <span class="lang-es">Descargar CV PDF</span>
-                            <span class="lang-en">Download CV PDF</span>
-                        </button>
+                        <div class="dropdown-container" id="cv-dropdown-container" style="position: relative;">
+                            <button id="download-cv" class="btn btn-secondary"
+                                style="display: inline-flex; align-items: center; gap: 8px;">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                                </svg>
+                                <span class="lang-es">Descargar CV PDF</span>
+                                <span class="lang-en">Download CV PDF</span>
+                                <svg id="dropdown-chevron" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" style="margin-left: 2px; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </button>
+                            <div class="dropdown-menu" id="cv-dropdown-menu">
+                                <a href="cv/green.html" target="_blank" class="dropdown-item">
+                                    <span class="dropdown-item-icon">🟢</span>
+                                    <div class="dropdown-item-details">
+                                        <span class="dropdown-item-title">
+                                            <span class="lang-es">Versión Verde (Emerald)</span>
+                                            <span class="lang-en">Green Version (Emerald)</span>
+                                        </span>
+                                        <span class="dropdown-item-desc">
+                                            <span class="lang-es">Diseño profesional en verde esmeralda</span>
+                                            <span class="lang-en">Professional design in emerald green</span>
+                                        </span>
+                                    </div>
+                                </a>
+                                <a href="cv/ver1.html" target="_blank" class="dropdown-item">
+                                    <span class="dropdown-item-icon">🔵</span>
+                                    <div class="dropdown-item-details">
+                                        <span class="dropdown-item-title">
+                                            <span class="lang-es">Versión Clásica (Indigo)</span>
+                                            <span class="lang-en">Classic Version (Indigo)</span>
+                                        </span>
+                                        <span class="dropdown-item-desc">
+                                            <span class="lang-es">Estilo tradicional en tono índigo</span>
+                                            <span class="lang-en">Traditional style in indigo tone</span>
+                                        </span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -572,7 +607,7 @@
                         </ul>
                     </div>
                     <div style="display: flex; gap: 12px;">
-                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                        <a href="https://www.linkedin.com/in/carlosmolano-felimaker" target="_blank" rel="noopener noreferrer"
                             class="btn btn-secondary" style="flex: 1; padding: 10px; font-size: 0.85rem;">LinkedIn ↗</a>
                         <a href="https://www.credly.com/" target="_blank" rel="noopener noreferrer"
                             class="btn btn-secondary" style="flex: 1; padding: 10px; font-size: 0.85rem;">Credly ↗</a>
@@ -716,11 +751,47 @@
             </div>
 
             <div class="certifications-grid">
-                <!-- Cert IBM AI -->
-                <div class="cert-card" style="grid-column: span 2;">
+                <!-- Cert 1: Google Data Analytics -->
+                <div class="cert-card" data-cert-file="certifications/google-data-analytics.html" style="cursor: pointer;" tabindex="0" role="button" aria-label="Ver cursos de Google Data Analytics / View Google Data Analytics courses">
                     <div class="cert-image-container"
-                        style="background-color: #0b1120; display: flex; align-items: center; justify-content: center; height: 180px;">
-                        <div style="font-size: 3rem; font-weight: 800; color: #0f62fe; letter-spacing: -2px;">IBM <span
+                        style="background: linear-gradient(135deg, #072b31 0%, #0d1e3a 100%); display: flex; align-items: center; justify-content: center; height: 160px; position: relative;">
+                        <div style="font-size: 3.2rem; font-weight: 800; color: #4285F4; letter-spacing: -2px; font-family: var(--font-display);">Google <span
+                                style="color: var(--primary-green);">Data</span></div>
+                    </div>
+                    <div class="cert-content">
+                        <h3 class="lang-es">Google Data Analytics</h3>
+                        <h3 class="lang-en">Google Data Analytics</h3>
+
+                        <p class="cert-issuer">Google Professional Credential</p>
+
+                        <p class="bio-text lang-es"
+                            style="font-size: 0.9rem; margin-bottom: 16px; color: var(--text-muted); flex-grow: 1;">
+                            Credencial Profesional de Análisis de Datos de Google. Acredita la capacidad para preparar, procesar, analizar y compartir datos usando hojas de cálculo, SQL, Tableau y Python.
+                        </p>
+                        <p class="bio-text lang-en"
+                            style="font-size: 0.9rem; margin-bottom: 16px; color: var(--text-muted); flex-grow: 1;">
+                            Google Data Analytics Professional Certificate. Validates skills in preparing, processing, analyzing, and sharing data using spreadsheets, SQL, Tableau, and Python.
+                        </p>
+
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; border-top: 1px solid var(--border-color); padding-top: 14px;">
+                            <span class="cert-link" style="font-weight: 700; color: var(--primary-green); display: inline-flex; align-items: center; gap: 4px; margin-top: 0;">
+                                <span class="lang-es">Ver Cursos (9) ↗</span>
+                                <span class="lang-en">View Courses (9) ↗</span>
+                            </span>
+                            <a href="https://www.credly.com/" target="_blank" rel="noopener noreferrer" class="cert-link"
+                                style="font-weight: 500; color: var(--text-muted); font-size: 0.8rem; margin-top: 0;">
+                                <span class="lang-es">Credly ↗</span>
+                                <span class="lang-en">Credly ↗</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cert 2: IBM AI Developer -->
+                <div class="cert-card" data-cert-file="certifications/ibm-ai-developer.html" style="cursor: pointer;" tabindex="0" role="button" aria-label="Ver cursos de IBM AI Developer / View IBM AI Developer courses">
+                    <div class="cert-image-container"
+                        style="background: linear-gradient(135deg, #0f2b46 0%, #1a103c 100%); display: flex; align-items: center; justify-content: center; height: 160px; position: relative;">
+                        <div style="font-size: 3.2rem; font-weight: 800; color: #0f62fe; letter-spacing: -2px; font-family: var(--font-display);">IBM <span
                                 style="color: var(--primary-green);">AI</span></div>
                     </div>
                     <div class="cert-content">
@@ -730,23 +801,25 @@
                         <p class="cert-issuer">IBM Professional Credential</p>
 
                         <p class="bio-text lang-es"
-                            style="font-size: 0.9rem; margin-bottom: 16px; color: var(--text-muted);">
-                            Credencial Profesional para el Desarrollo e Integración Avanzada de Aplicaciones de
-                            Inteligencia Artificial. Acredita amplios conocimientos en la integración de modelos de
-                            lenguaje grandes (LLMs), ingeniería de prompts y automatizaciones inteligentes.
+                            style="font-size: 0.9rem; margin-bottom: 16px; color: var(--text-muted); flex-grow: 1;">
+                            Credencial Profesional para el Desarrollo e Integración Avanzada de Aplicaciones de Inteligencia Artificial. Acredita la capacidad para diseñar y desarrollar aplicaciones web y agentes de IA generativa con Flask y Python.
                         </p>
                         <p class="bio-text lang-en"
-                            style="font-size: 0.9rem; margin-bottom: 16px; color: var(--text-muted);">
-                            Professional Credential for Advanced AI Application Development &amp; Integration. Validates
-                            deep expertise in integrating Large Language Models (LLMs), prompt engineering, and building
-                            custom automation pipelines.
+                            style="font-size: 0.9rem; margin-bottom: 16px; color: var(--text-muted); flex-grow: 1;">
+                            IBM AI Developer Professional Certificate. Validates skills in designing and developing web applications and custom generative AI-powered solutions using Python and Flask.
                         </p>
 
-                        <a href="https://www.credly.com/" target="_blank" rel="noopener noreferrer" class="cert-link"
-                            style="font-weight: 700; color: var(--primary-green);">
-                            <span class="lang-es">Validar Credencial en Credly ↗</span>
-                            <span class="lang-en">Validate Credential on Credly ↗</span>
-                        </a>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; border-top: 1px solid var(--border-color); padding-top: 14px;">
+                            <span class="cert-link" style="font-weight: 700; color: var(--primary-green); display: inline-flex; align-items: center; gap: 4px; margin-top: 0;">
+                                <span class="lang-es">Ver Cursos (10) ↗</span>
+                                <span class="lang-en">View Courses (10) ↗</span>
+                            </span>
+                            <a href="https://www.credly.com/" target="_blank" rel="noopener noreferrer" class="cert-link"
+                                style="font-weight: 500; color: var(--text-muted); font-size: 0.8rem; margin-top: 0;">
+                                <span class="lang-es">Credly ↗</span>
+                                <span class="lang-en">Credly ↗</span>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -782,7 +855,7 @@
 
             <div class="projects-grid" id="projects-grid">
                 <!-- Project 1: TopMedica -->
-                <article class="project-card filter-frontend" data-project-file="projects/topmedica.html">
+                <article class="project-card filter-frontend" data-project-file="projects/topmedica.html" tabindex="0" role="button" aria-label="Ver detalles del proyecto TopMedica ERP / View TopMedica ERP project details">
                     <div class="project-img-wrapper">
                         <div class="project-card-img"
                             style="background: linear-gradient(135deg, #1e1b4b 0%, #311042 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
@@ -806,7 +879,7 @@
                 </article>
 
                 <!-- Project 2: VickyOn -->
-                <article class="project-card filter-backend" data-project-file="projects/vickyon.html">
+                <article class="project-card filter-backend" data-project-file="projects/vickyon.html" tabindex="0" role="button" aria-label="Ver detalles del proyecto VickyOn Automation / View VickyOn Automation project details">
                     <div class="project-img-wrapper">
                         <div class="project-card-img"
                             style="background: linear-gradient(135deg, #022c22 0%, #064e3b 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
@@ -830,7 +903,7 @@
                 </article>
 
                 <!-- Project 3: AuctionVision AI -->
-                <article class="project-card filter-devops" data-project-file="projects/auctionvision-ai.html">
+                <article class="project-card filter-devops" data-project-file="projects/auctionvision-ai.html" tabindex="0" role="button" aria-label="Ver detalles del proyecto AuctionVision AI / View AuctionVision AI project details">
                     <div class="project-img-wrapper">
                         <div class="project-card-img"
                             style="background: linear-gradient(135deg, #581c87 0%, #3b0764 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
@@ -854,7 +927,7 @@
                 </article>
 
                 <!-- Project 4: ClaimerBox -->
-                <article class="project-card filter-frontend" data-project-file="projects/claimerbox.html">
+                <article class="project-card filter-frontend" data-project-file="projects/claimerbox.html" tabindex="0" role="button" aria-label="Ver detalles del proyecto ClaimerBox SaaS / View ClaimerBox SaaS project details">
                     <div class="project-img-wrapper">
                         <div class="project-card-img"
                             style="background: linear-gradient(135deg, #172554 0%, #1e3a8a 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
@@ -878,7 +951,7 @@
                 </article>
 
                 <!-- Project 5: MVLWa -->
-                <article class="project-card filter-backend" data-project-file="projects/mvlwa.html">
+                <article class="project-card filter-backend" data-project-file="projects/mvlwa.html" tabindex="0" role="button" aria-label="Ver detalles del proyecto MVLWa Automation / View MVLWa Automation project details">
                     <div class="project-img-wrapper">
                         <div class="project-card-img"
                             style="background: linear-gradient(135deg, #111 0%, #333 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
@@ -1222,7 +1295,7 @@
                 <ul>
                     <li><a href="https://github.com/felimaker" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                     <li><a href="https://vercel.com/" target="_blank" rel="noopener noreferrer">Vercel</a></li>
-                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://www.linkedin.com/in/carlosmolano-felimaker" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
                 </ul>
             </div>
         </div>
@@ -1269,16 +1342,16 @@
         <!-- Header -->
         <div class="cv-header">
             <div class="cv-title-section">
-                <h1 class="cv-name">Carlos Molano</h1>
+                <div class="cv-name">Carlos Molano</div>
                 <p class="cv-subtitle lang-es">Ingeniero Full Stack Senior &amp; Ingeniero de Soluciones de IA</p>
                 <p class="cv-subtitle lang-en">Senior Full Stack Developer &amp; AI Solutions Engineer</p>
             </div>
             <div class="cv-contact-info">
                 <p>Email: <a href="#" class="protected-email"
-                        data-email="ZmVsaWNvYWNoQGdtYWlsLmNvbQ==">felicoach@gmail.com</a></p>
+                        data-email="ZmVsaWNvYWNoQGdtYWlsLmNvbQ==">felicoach.usa@gmail.com</a></p>
                 <p>Tel: <a href="tel:+14695596166">+1 (469) 559-6166</a></p>
                 <p>Web: <a href="https://felimaker.com">felimaker.com</a></p>
-                <p>GitHub: <a href="https://github.com/felimaker" target="_blank">github.com/felimaker</a></p>
+                <p>GitHub: <a href="https://github.com/felimaker" target="_blank" rel="noopener noreferrer">github.com/felimaker</a></p>
             </div>
         </div>
 
@@ -1469,9 +1542,11 @@
             <h2 class="cv-section-title lang-es">Certificaciones</h2>
             <h2 class="cv-section-title lang-en">Certifications</h2>
             <ul class="cv-exp-list lang-es">
+                <li>Certificado Profesional de Análisis de Datos de Google (Google Data Analytics)</li>
                 <li>Desarrollo de IA Certificado por IBM (IBM Certified AI Developer)</li>
             </ul>
             <ul class="cv-exp-list lang-en">
+                <li>Google Data Analytics Professional Certificate</li>
                 <li>IBM Certified AI Developer</li>
             </ul>
         </div>

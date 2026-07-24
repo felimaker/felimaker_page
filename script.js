@@ -261,7 +261,16 @@ document.addEventListener('DOMContentLoaded', () => {
     const modalContentArea = document.getElementById('modal-content-area');
     const projectDetailTriggers = document.querySelectorAll('.project-card');
 
+    // Accessibility Helper: Activate clickable items via keyboard (Enter/Space)
+    function handleKeyboardActivation(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault(); // Avoid page scroll on spacebar press
+            this.click();
+        }
+    }
+
     projectDetailTriggers.forEach(card => {
+        card.addEventListener('keydown', handleKeyboardActivation);
         card.addEventListener('click', (e) => {
             // Prevent execution if clicking other links or direct buttons
             if (e.target.closest('a')) return;
@@ -338,6 +347,61 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
             closeModal();
         }
+    });
+
+    // ==========================================================================
+    // 7.2. Glassmorphic Certification Detail Modal (Vanilla JS Ajax Loading)
+    // ==========================================================================
+    const certDetailTriggers = document.querySelectorAll('.cert-card');
+
+    certDetailTriggers.forEach(card => {
+        card.addEventListener('keydown', handleKeyboardActivation);
+        card.addEventListener('click', (e) => {
+            // Prevent execution if clicking other links or direct buttons
+            if (e.target.closest('a')) return;
+
+            const certFilePath = card.getAttribute('data-cert-file');
+            if (!certFilePath) return;
+
+            // Open Modal
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Lock background scroll
+            modalContentArea.innerHTML = '<div class="modal-spinner"></div>'; // Show loader
+
+            // Fetch the details html file content
+            fetch(certFilePath)
+                .then(response => {
+                    if (!response.ok) throw new Error("No se pudo recuperar la información de la certificación.");
+                    return response.text();
+                })
+                .then(htmlText => {
+                    // Create parser to extract specific section content
+                    const parser = new DOMParser();
+                    const doc = parser.parseFromString(htmlText, 'text/html');
+
+                    // Grab target container contents
+                    const portfolioInfo = doc.querySelector('.portfolio-info') || doc.querySelector('#main') || doc.body;
+
+                    if (portfolioInfo) {
+                        let contentHtml = portfolioInfo.innerHTML;
+
+                        // Replace relative image paths if necessary
+                        contentHtml = contentHtml.replace(/\.\.\/assets\//g, 'assets/');
+
+                        // Insert clean structures
+                        modalContentArea.innerHTML = `
+                            <div class="modal-project-details">
+                                ${contentHtml}
+                            </div>
+                        `;
+                    } else {
+                        modalContentArea.innerHTML = `<p class="error-text">No certification details content could be parsed.</p>`;
+                    }
+                })
+                .catch(error => {
+                    modalContentArea.innerHTML = `<p class="error-text">Error: ${error.message}</p>`;
+                });
+        });
     });
 
     // ==========================================================================
@@ -494,9 +558,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // 9. Download CV in PDF (Browser Print Trigger)
     // ==========================================================================
     const downloadCvBtn = document.getElementById('download-cv');
-    if (downloadCvBtn) {
-        downloadCvBtn.addEventListener('click', () => {
-            window.print();
+    const cvDropdownContainer = document.getElementById('cv-dropdown-container');
+    if (downloadCvBtn && cvDropdownContainer) {
+        downloadCvBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            cvDropdownContainer.classList.toggle('active');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!cvDropdownContainer.contains(e.target)) {
+                cvDropdownContainer.classList.remove('active');
+            }
+        });
+
+        // Close dropdown when pressing Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                cvDropdownContainer.classList.remove('active');
+            }
         });
     }
 
@@ -509,7 +589,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (encoded) {
             const email = atob(encoded);
             el.href = 'mailto:' + email;
-            if (el.textContent.trim() === 'email...' || el.textContent.trim() === 'felicoach@gmail.com') {
+            if (el.textContent.trim() === 'email...' || el.textContent.trim() === 'felicoach.usa@gmail.com') {
                 el.textContent = email;
             }
         }
