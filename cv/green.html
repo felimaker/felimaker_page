@@ -10,18 +10,81 @@
     <style>
         @media print {
             body {
-                background-color: white;
-                padding: 0;
+                background-color: white !important;
+                color: black !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+
+            .cv-container {
+                box-shadow: none !important;
+                border-top: none !important;
+                padding: 0 !important;
+                margin: 0 auto !important;
+                max-width: 680px !important;
+                width: 100% !important;
             }
 
             .page-break {
-                page-break-before: always;
+                page-break-before: always !important;
+                break-before: page !important;
+                height: 0 !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                border: none !important;
+            }
+
+            /* Adjust typography & layout vertical margins slightly for printing */
+            header {
+                padding-bottom: 1rem !important;
+                margin-bottom: 1.5rem !important;
+            }
+
+            h1 {
+                font-size: 2.5rem !important;
+                line-height: 1.1 !important;
+            }
+
+            h2 {
+                font-size: 1.25rem !important;
+                margin-bottom: 0.5rem !important;
+            }
+
+            h3 {
+                font-size: 1.1rem !important;
+            }
+
+            .content-section {
+                margin-bottom: 1rem !important;
+            }
+
+            .space-y-8 > :not([hidden]) ~ :not([hidden]) {
+                margin-top: 1.25rem !important;
+            }
+
+            ul.list-disc {
+                margin-top: 0.5rem !important;
+            }
+
+            ul.list-disc > li {
+                margin-bottom: 0.25rem !important;
+            }
+
+            /* Prevent elements from breaking across pages */
+            section, .content-section, p, li, .space-y-8 > div {
+                page-break-inside: avoid !important;
+                break-inside: avoid !important;
+            }
+
+            /* Hide interactive elements when printing */
+            .no-print {
+                display: none !important;
             }
         }
 
         @page {
-            size: A4;
-            margin: 1.5cm;
+            size: letter;
+            margin: 0.6in;
         }
 
         .content-section {
@@ -32,17 +95,31 @@
 
 <body class="bg-gray-50 py-10 font-sans text-gray-900">
 
-    <div class="container mx-auto max-w-4xl bg-white shadow-lg p-12 border-t-8 border-emerald-700">
+    <!-- Floating PDF Print/Download Button -->
+    <div class="fixed top-6 right-6 no-print z-50">
+        <button onclick="window.print()" class="flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-2.5 px-4 rounded-full shadow-lg transition-all transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2" aria-label="Imprimir o guardar CV como PDF">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+            </svg>
+            <span class="text-sm tracking-wider">PDF</span>
+        </button>
+    </div>
+
+    <div class="cv-container container mx-auto max-w-4xl bg-white shadow-lg p-12 border-t-8 border-emerald-700">
         <header class="border-b pb-6 mb-8">
             <h1 class="text-5xl font-extrabold text-gray-900 tracking-tight">Carlos Molano</h1>
             <p class="text-2xl text-emerald-700 font-semibold mt-2">Senior Full Stack Developer & AI Solutions Engineer
             </p>
-            <div class="flex flex-wrap gap-x-6 gap-y-2 mt-4 text-sm text-gray-600 font-medium">
-                <span>📍 Plano, TX</span>
-                <span>📞 +1 (940) 301-1463</span>
-                <span>📧 felicoach.usa@gmail.com</span>
-                <a href="https://felimaker.com" class="text-emerald-600 hover:underline">felimaker.com</a>
-                <a href="https://github.com/felimaker" class="text-emerald-600 hover:underline">github.com/felimaker</a>
+            <div class="flex flex-wrap items-center justify-between gap-y-2 mt-4 text-sm text-gray-600 font-medium border-t pt-4">
+                <div class="flex flex-wrap gap-x-6 gap-y-2">
+                    <span>📍 Plano, TX</span>
+                    <span>📞 +1 (940) 301-1463</span>
+                    <span>📧 felicoach.usa@gmail.com</span>
+                </div>
+                <div class="flex gap-x-6">
+                    <a href="https://felimaker.com" class="text-emerald-600 hover:underline">felimaker.com</a>
+                    <a href="https://github.com/felimaker" class="text-emerald-600 hover:underline">github.com/felimaker</a>
+                </div>
             </div>
         </header>
 
