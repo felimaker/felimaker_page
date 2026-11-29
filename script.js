@@ -254,12 +254,59 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ==========================================================================
-    // 7. Glassmorphic Project Detail Modal (Vanilla JS Ajax Loading)
+    // 7. Glassmorphic Project Detail Modal & Live App Runner
     // ==========================================================================
     const modal = document.getElementById('project-modal');
+    const modalContainer = modal ? modal.querySelector('.modal-container') : null;
     const modalClose = document.getElementById('modal-close');
     const modalContentArea = document.getElementById('modal-content-area');
     const projectDetailTriggers = document.querySelectorAll('.project-card');
+    const launchAppButtons = document.querySelectorAll('.btn-launch-app');
+
+    // Open Live App inside embedded viewport modal
+    function openLiveAppModal(appUrl, appTitle) {
+        if (!modal || !modalContentArea) return;
+        if (modalContainer) {
+            modalContainer.classList.add('modal-app-runner');
+        }
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+
+        modalContentArea.innerHTML = `
+            <div class="app-runner-shell">
+                <div class="app-runner-toolbar">
+                    <div class="app-runner-title">
+                        <span class="live-dot"></span>
+                        <span>${appTitle}</span>
+                    </div>
+                    <div class="app-runner-controls">
+                        <button type="button" class="app-runner-btn" id="app-runner-reload" title="Recargar / Reload">↻</button>
+                        <a href="${appUrl}" target="_blank" rel="noopener noreferrer" class="app-runner-btn" title="Abrir en nueva pestaña / Open in new tab">↗</a>
+                    </div>
+                </div>
+                <iframe class="app-runner-frame" id="app-runner-frame" src="${appUrl}" title="${appTitle}" loading="eager"></iframe>
+            </div>
+        `;
+
+        const reloadBtn = document.getElementById('app-runner-reload');
+        const iframe = document.getElementById('app-runner-frame');
+        if (reloadBtn && iframe) {
+            reloadBtn.addEventListener('click', () => {
+                iframe.src = iframe.src;
+            });
+        }
+    }
+
+    launchAppButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const appUrl = btn.getAttribute('data-app-url');
+            const appTitle = btn.getAttribute('data-app-title') || 'Live App';
+            if (appUrl) {
+                openLiveAppModal(appUrl, appTitle);
+            }
+        });
+    });
 
     // Accessibility Helper: Activate clickable items via keyboard (Enter/Space)
     function handleKeyboardActivation(e) {
@@ -272,8 +319,12 @@ document.addEventListener('DOMContentLoaded', () => {
     projectDetailTriggers.forEach(card => {
         card.addEventListener('keydown', handleKeyboardActivation);
         card.addEventListener('click', (e) => {
-            // Prevent execution if clicking other links or direct buttons
-            if (e.target.closest('a')) return;
+            // Prevent execution if clicking other links or direct launch buttons
+            if (e.target.closest('a') || e.target.closest('.btn-launch-app')) return;
+
+            if (modalContainer) {
+                modalContainer.classList.remove('modal-app-runner');
+            }
 
             const projectFilePath = card.getAttribute('data-project-file');
             if (!projectFilePath) return;
@@ -325,6 +376,9 @@ document.addEventListener('DOMContentLoaded', () => {
         modal.classList.add('hidden');
         document.body.style.overflow = 'auto'; // Unlock background scroll
         setTimeout(() => {
+            if (modalContainer) {
+                modalContainer.classList.remove('modal-app-runner');
+            }
             modalContentArea.innerHTML = '';
         }, 300);
     }

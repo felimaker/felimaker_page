@@ -2,12 +2,62 @@ import { defineConfig } from 'vite';
 import fs from 'fs';
 import path from 'path';
 
+const MIME_TYPES = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.mjs': 'application/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.gif': 'image/gif',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.webp': 'image/webp',
+  '.woff': 'font/woff',
+  '.woff2': 'font/woff2',
+  '.mp3': 'audio/mpeg',
+  '.wav': 'audio/wav',
+  '.ogg': 'audio/ogg',
+  '.wasm': 'application/wasm'
+};
+
 export default defineConfig({
+  optimizeDeps: {
+    entries: ['index.html', 'projects/*.html']
+  },
   plugins: [
+    {
+      name: 'serve-apps-static-in-dev',
+      configureServer(server) {
+        // Serve /apps/* directly as static files so Vite's import-analysis does not
+        // rewrite or fail on browser importmaps / external CDN imports inside sub-apps.
+        server.middlewares.use('/apps', (req, res, next) => {
+          const appsRoot = path.resolve(__dirname, 'apps');
+          const cleanUrl = (req.url || '/').split('?')[0];
+          let filePath = path.resolve(appsRoot, '.' + decodeURIComponent(cleanUrl));
+          if (!filePath.startsWith(appsRoot)) {
+            next();
+            return;
+          }
+          if (fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()) {
+            filePath = path.join(filePath, 'index.html');
+          }
+          if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
+            const ext = path.extname(filePath).toLowerCase();
+            res.setHeader('Content-Type', MIME_TYPES[ext] || 'application/octet-stream');
+            fs.createReadStream(filePath).pipe(res);
+            return;
+          }
+          next();
+        });
+      }
+    },
     {
       name: 'copy-static-files',
       closeBundle() {
-        const dirsToCopy = ['cv', 'certifications', 'projects'];
+        const dirsToCopy = ['cv', 'certifications', 'projects', 'apps'];
         const filesToCopy = [
           'robots.txt',
           'sitemap.xml',

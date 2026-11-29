@@ -1051,6 +1051,11 @@ img {
     position: absolute;
     top: 12px;
     left: 12px;
+    right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
 }
 
 .project-card-category {
@@ -1063,6 +1068,112 @@ img {
     font-weight: 600;
     padding: 4px 10px;
     border-radius: 4px;
+}
+
+.live-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgba(18, 214, 64, 0.16);
+    border: 1px solid rgba(18, 214, 64, 0.45);
+    color: var(--primary-green);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--primary-green);
+    box-shadow: 0 0 8px var(--primary-green);
+    animation: livePulse 1.8s ease-in-out infinite;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+@keyframes livePulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.85); }
+}
+
+.project-card--live {
+    border-color: rgba(18, 214, 64, 0.25);
+}
+
+.project-card-actions {
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.project-card-actions .btn {
+    flex: 1;
+    font-size: 0.85rem;
+    padding: 10px 12px;
+    text-align: center;
+}
+
+/* AI Programming Agents Banner */
+.ai-agents-banner {
+    background: linear-gradient(135deg, rgba(18, 214, 64, 0.08) 0%, rgba(15, 23, 42, 0.75) 100%);
+    border: 1px solid rgba(18, 214, 64, 0.25);
+    border-radius: var(--radius-md);
+    padding: 28px 32px;
+    margin-bottom: 36px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+.ai-agents-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--primary-green);
+    background-color: rgba(18, 214, 64, 0.12);
+    border: 1px solid rgba(18, 214, 64, 0.35);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+}
+
+.ai-agents-banner h3 {
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.ai-agents-banner p {
+    color: var(--text-muted);
+    font-size: 0.96rem;
+    line-height: 1.65;
+    margin-bottom: 18px;
+    max-width: 900px;
+}
+
+.ai-agents-pillars {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ai-pillar {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-main);
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 6px 14px;
+    border-radius: 8px;
 }
 
 .project-card-content {
@@ -1557,6 +1668,91 @@ img {
 
 .modal-body-content {
     color: var(--text-main);
+}
+
+/* Live App Runner Modal */
+.modal-container.modal-app-runner {
+    max-width: 1200px;
+    width: 95vw;
+    height: 88vh;
+    max-height: 88vh;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-container.modal-app-runner .modal-close-btn {
+    top: 10px;
+    right: 12px;
+    z-index: 10;
+}
+
+.modal-container.modal-app-runner .modal-body-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-runner-shell {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+
+.app-runner-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 56px 12px 20px;
+    background-color: rgba(15, 23, 42, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    flex-shrink: 0;
+}
+
+.app-runner-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text-main);
+}
+
+.app-runner-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.app-runner-btn {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--text-main);
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: var(--transition-fast);
+}
+
+.app-runner-btn:hover {
+    border-color: var(--primary-green);
+    color: var(--primary-green);
+}
+
+.app-runner-frame {
+    flex: 1;
+    width: 100%;
+    border: none;
+    background-color: #070b14;
 }
 
 /* Spinner inside details loader */
