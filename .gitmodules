@@ -1,0 +1,3 @@
+[submodule "apps/liam-one-online"]
+	path = apps/liam-one-online
+	url = https://github.com/felimaker/liam_game.git
