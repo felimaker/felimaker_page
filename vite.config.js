@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 import fs from 'fs';
 import path from 'path';
+import { execSync } from 'child_process';
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -57,6 +58,23 @@ export default defineConfig({
     {
       name: 'copy-static-files',
       closeBundle() {
+        // Ensure submodule apps are populated in CI/hosting environments (e.g. Vercel/Netlify)
+        // where git submodules may not be checked out automatically.
+        const liamEntry = path.resolve(__dirname, 'apps', 'liam-one-online', 'index.html');
+        if (!fs.existsSync(liamEntry)) {
+          console.log('[copy-static-files] Submodule apps/liam-one-online missing, fetching...');
+          try {
+            execSync('git submodule update --init --recursive', { stdio: 'inherit' });
+          } catch {
+            // Ignore if .git is stripped in the build container
+          }
+          if (!fs.existsSync(liamEntry)) {
+            const liamDir = path.resolve(__dirname, 'apps', 'liam-one-online');
+            fs.rmSync(liamDir, { recursive: true, force: true });
+            execSync('git clone --depth 1 https://github.com/felimaker/liam_game.git apps/liam-one-online', { stdio: 'inherit' });
+          }
+        }
+
         const dirsToCopy = ['cv', 'certifications', 'projects', 'apps'];
         const filesToCopy = [
           'robots.txt',
